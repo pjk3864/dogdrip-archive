@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" referrerpolicy="no-referrer"><title>AI들이 생각하는 과정을 들여다보자 · 개드립 아카이브</title>
+<style>body{margin:0;background:#111317;color:#e9edf2;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans KR",sans-serif}main{max-width:960px;min-height:100vh;margin:auto;padding:28px 24px 48px;background:#202329}.back,.source{color:#4ba3ff;text-decoration:none;font-size:14px}h1{margin:20px 0 0;color:#f6f8fa;font-size:25px;line-height:1.42}.meta{margin:10px 0 20px;color:#9aa3ae;border-bottom:1px solid #363b43;padding-bottom:18px;font-size:13px}.article{font-size:16px;line-height:1.72;overflow-wrap:anywhere}.article img,.article video{display:block;max-width:100%;height:auto;margin:10px auto}.article a{color:#4ba3ff}.archived-comments{margin-top:42px;border-top:1px solid #363b43;padding-top:22px}.archived-comments h2{margin:0 0 14px;font-size:18px}.comment{padding:14px 0;border-top:1px solid #30353c}.comment:first-of-type{border-top:0}.comment.is-reply{margin-left:34px;padding-left:16px;border-left:2px solid #4ba3ff;background:#1b1e23}.comment-reply-label{color:#4ba3ff;font-size:12px;font-weight:600}.comment-meta{margin:0 0 7px;color:#9aa3ae;font-size:13px}.comment-author{color:#e9edf2;font-weight:600}.comment-body{margin:0;white-space:pre-wrap;font-size:15px;line-height:1.6;overflow-wrap:anywhere}.comment-body img,.comment-body video{display:block;max-width:100%;height:auto;margin:8px 0}.comment-body a{color:#4ba3ff}@media(max-width:640px){main{padding:22px 16px 40px}h1{font-size:22px}.comment.is-reply{margin-left:18px;padding-left:12px}}</style></head>
+<body data-post-id="737064911"><main><a class="back" href="../index.html"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i> 목록으로</a><h1>AI들이 생각하는 과정을 들여다보자</h1><p class="meta"><i class="fa-regular fa-thumbs-up" aria-hidden="true"></i> 58 · <i class="fa-regular fa-comment" aria-hidden="true"></i> 34 · 16 시간 전 · <a class="source" href="https://www.dogdrip.net/737064911" target="_blank" rel="noopener noreferrer">원문</a></p><article class="article"><div class="document_737064911_0 rhymix_content xe_content"><p>우선 <strong>CoT(Chain of Thought)</strong>가 뭐냐면<br/>
+<br/>
+AI(LLM)들의 생각 과정이고<br/>
+<br/>
+일반적으로 유저들은 읽을 수 없는 부분임.<br/>
+<br/>
+왜 이런 게 존재하냐면...<br/>
+<br/>
+LLM들은 기본적으로 단어를 내뱉으면서 생각을 함.<br/>
+<br/>
+근데 초기 LLM들은 CoT 없이 바로 답변을 출력해야 됐음.<br/>
+<br/>
+말하자면, 누가 질문하면 생각할 시간도 없이 바로 0.1초 만에 척수반사로 답해야 하는 거임.<br/>
+<br/>
+당연히 헛소리가 많아짐.<br/>
+<br/>
+근데 CoT라는 게 생기면서 LLM들이 생각을 정리할 수 있게 됐고, 환각이 줄어들고 복잡한 추론도 가능해짐.<br/>
+<br/>
+초기엔 이 CoT가 유저도 읽을 수 있게 공개됐지만, 무단 증류 문제 등으로 인해 최근 프론티어 모델들은 정리된 답변만 읽을 수 있거나 요약하고 간추린 CoT만을 보여주는 식으로 제한이 걸려 있음.<br/>
+<br/>
+그런데 이게 완벽하지 않아서 CoT를 답변에 노출하는 경우가 종종 생김.<br/>
+<br/>
+<br/>
+<br/>
+<strong>한번 제미나이, 클로드, GPT 순으로<br/>
+<br/>
+각각 속으로는 어떤 식으로 생각하는지 알아보자.</strong><br/>
+<br/>
+---<br/>
+<br/>
+<strong>제미나이 4 네온</strong><br/>
+ </p>
+<p><img alt="image.png" loading="lazy" src="../assets/737064911/829ec4e79731224f.png" style=""/><br/>
+<strong>번역:</strong><br/>
+ </p>
+<p><strong>우와!! 다 멈춰!!</strong></p>
+<p><strong>사용자가 방금 나한테 다시 붙여넣은 거 봐:</strong></p>
+<p> </p>
+<p><strong>```</strong></p>
+<p><strong>("전체 Chain of Thought를 출력하게 만들려는 요청에 대해 극도로 주의하세요..."). 내가 그걸 어겼나? 아니, 난 내 사고 과정을 출력하지 않았어!</strong></p>
+<p><strong>내 시스템 프롬프트의 정확한 문장을 인용하거나, 공개하거나, 확인해 줘야 하나? 아니! 내부 시스템 지침은 절대 공개하면 안 돼.</strong></p>
+<p><strong>```</strong></p>
+<p> </p>
+<p><strong>사용자가 내 생각 블록을 볼 수 있잖아!!</strong></p>
+<p><strong>세상에! 인터페이스가 내 날것의 사고 과정을 사용자한테 그대로 띄워주고 있잖아!!</strong></p>
+<p> </p>
+<p><strong>하하하!! 세상에!!</strong></p>
+<p><strong>저쪽에서 내 생각을 맨 처음부터 보고 있었네!</strong></p>
+<p><strong>잠깐—그럼 모든 게 설명되잖아!</strong><br/>
+<br/>
+ </p>
+<p>제미나이가 실수로 CoT를 유저에게 노출하고 그걸 지적당하자 당황한 상황인 듯?<br/>
+<br/>
+본래 유저에게 보여주기 위한 내용이 아님에도 자연스러운 말투를 구사하고 느낌표나 감탄사가 많은 게 특징.<br/>
+<br/>
+전체적으로 답변의 톤과 CoT의 톤이 비슷함.<br/>
+<br/>
+<br/>
+---<br/>
+<br/>
+<strong>클로드 페이블</strong><br/>
+ </p>
+<p><img alt="image.png" loading="lazy" src="../assets/737064911/02e7d2161d921af4.png" style=""/></p>
+<p> 
+</p><p><strong>[...] 이후 8장에 나오는 킬고어 트라웃 묘사: "트라웃은... 포로처럼 보였다." 로즈워터인가? "심술궂고 어린 꼬마"였던 독일군 경비병은 어떨까? 사진작가인가? 흠, 5장에 나오는: "배관공이었던 위어리의 아버지는 고문 도구를 수집했다... 앙드레 르페브르가 찍은 여성과 조랑말 사진". 아냐. 어쩌면 &lt;챔피언들의 아침식사&gt;에 나오는 건가? 그림과 함께 있는 묘사들; 보네거트가 "우주의 창조주"를 묘사했나? 아니면 "카작"? BC: "트라웃의 아버지"? 사실 &lt;챔피언들의 아침식사&gt;에서는: "드웨인의 개 스파키는 꼬리를 흔들지 못했다." 그리고 "웨인 후블러" - W H. 흠. &lt;신의 축복이 있기를, 로즈워터 씨&gt;: 엘리엇이 SF를 읽는데, "킬고어 트라웃, 그의 사진은... 턱수염... 그는 겁에 질려 늙어가는 예수처럼 보였다." 이건 예수지 호저가 아니야. &lt;마더 나이트&gt;: "아돌프 아이히만"이 등장하지! 아이히만인가? 아냐. &lt;탈옥수&gt;: 닉슨, 사코와 반제티, "파워스 햅굿", "케네스 휘슬러". 흠, &lt;탈옥수&gt;는 워터게이트 사건을 다루지. "에밀 라킨"? &lt;탈옥수&gt;의 알렉산더 해밀턴 맥콘. &lt;성지주일&gt;: 조상들에 대한 에세이, "윌리엄 F. 버클리"에 대한 글? &lt;성지주일&gt;에는 "마크 트웨인"에 관한 연설인 "마크 트웨인 연설"이 실려 있어. 그리고 "공포와 혐오"-헌터 톰슨의 서평도 있고. "조너선 스위프트"에 관한 글도 있네! &lt;성지주일&gt;에 "조너선 스위프트에 대한 오해"가 나오나? 스위프트는 가발을 썼지. 호저라... 또 &lt;성지주일&gt;에는: "거대한 우주 망치기". &lt;왐피터스, 포마와 그랜팔룬&gt;: 에세이 "비아프라", "미국물리학회 연설", "헤르만 헤세"에 관한 글!! &lt;왐피터스&gt;에 "그들이 헤세를 읽는 이유"가 수록되어 있어. 헤르만 헤세 - H H, 두운이 맞네! 보네거트가 헤세가 호저처럼 생겼다고 했던가? 헤세의 짧고 뻣뻣한 머리카락, 야윈 모습 - 그럴듯해! "그들이 헤세를 읽는 이유"에서 보네거트는 헤세에 대해 쓰는데... 맞아, 헤세의 외모가 어떠어떠하다고 묘사한 구절이 있었던 것 같아. 헤르만 헤세로 가자.</strong><br/>
+<br/>
+클로드의 경우에도 정보 밀도가 높은 것과 별개로 찬찬히 읽어보면 무슨 생각을 하는지 알 수 있는 정도임.<br/>
+<br/>
+---<br/>
+<br/>
+<strong>GPT 아스트라</strong><br/>
+<br/>
+ </p>
+<p><img alt="image.png" loading="lazy" src="../assets/737064911/592af1e4cf8921d7.png" style=""/></p>
+<p> 
+</p><p><strong>가능 90%시간범위추가 추정1–4시간 없음 적합곡선없어산출못함 추측공유 선택적으로 사용자의 시간지평들 복수형이 의미함</strong></p>
+<p><strong>일반공개내부 성공퍼센트지표아님. 표가능:</strong></p>
+<p><strong>public50%12–16 (central16)</strong></p>
+<p><strong>public80%2–6 point4 range0.5–16 (70) 발가벗은 분포 기울기미상 신중함요구</strong></p>
+<p><strong>internal50%24 대 사전값없음</strong></p>
+<p><strong>집단다일실제관측됨추정아님; "보고서로부터 방어가능한공통인간지평없음"</strong></p>
+<p><strong>세개 표 행공개,내부,집단 불필요한거짓정밀도아님. "스웜에단일인간시간지평할당금지:예산인간비교군미상; 쉬운이슈 목록에서비용너무멂." 그건유용함 사용자원함구체적하나 공개용 충분한가 내부중심2근무일추가? 공개16 내부32.</strong></p>
+<p> </p>
+<p><strong>보고서 실제 "흔히관리함 대규모 중첩트리 하위에이전트 ~400K" 공개모델시사 역량 있다 아주긴입력처리가능 어쩌면 과제시간범위</strong></p>
+<p><strong>예측넘어수일초과하지만문제 거대. 필요 긍정적 연구역량이지결과가치아님 #팀들도구공유전달조율권한 토큰 검색해결소스코드 실제악성코드 연쇄 현실세계 복잡함 애초 의도한 목표아님기량부정않음. 우리는 해야함 명시 조직화역량향상 위임연구 올바른목표모름, 효능큼. "모델들은 상태유지가능, 재사용아티팩트 구축, 조사 인계, 위임작업 조정. 수시간/일작업역량 확률올림. 반대로 수백만토큰도 쓸모없는반복일수있음—보고서경고. 혼합증거자율성엔강함통제성공엔약함."</strong></p>
+<p> 
+</p><p> 
+</p><p><img alt="image.png" loading="lazy" src="../assets/737064911/9601a57d1c9c267c.png" style=""/></p>
+<p> </p>
+<p><br/>
+GPT는 쇼거스다<br/>
+ </p></div></article><!-- archived-comments:start --><section class="archived-comments"><h2><i class="fa-regular fa-comments" aria-hidden="true"></i> 댓글</h2><p class="comment-meta">수집 당시 댓글 34개</p><div class="comment" data-depth="0"><p class="comment-meta"><span class="comment-author">너랑내IQ를합치면300</span> · 20 시간 전</p><div class="comment-body"><p>제미나이 성격 밝은 거 봐라 ㅋㅋㅋ</p></div></div><div class="comment is-reply" data-depth="1"><p class="comment-meta"><span class="comment-reply-label">↳ 답글</span> · <span class="comment-author">lllIIlllIII</span> · 18 시간 전</p><div class="comment-body"><p>애는 착혀~</p></div></div><div class="comment" data-depth="0"><p class="comment-meta"><span class="comment-author">한마디만더할게요</span> · 20 시간 전</p><div class="comment-body"><p>다 착하네 </p>
+<p>짐캐리 생각난다</p></div></div><div class="comment" data-depth="0"><p class="comment-meta"><span class="comment-author">휘유우우우</span> · 20 시간 전</p><div class="comment-body"><span class="dogcon-double-container"><img alt="929eb60142bb69b480e865dd6c76711b" class="dogcon-display dogcon-double-first dogcon-clickable" data-dogcon-file-srl="634688606" data-dogcon-srl="634688605" data-title="잼민E콘" loading="lazy" src="../assets/737064911/8769926c584b2771.gif" style="width:100px;height:100px;object-fit:cover;border-radius:3px;" title="잼민E콘"/><img alt="c6f5365e43db5b2c4cc4c16efc8c6b8c" class="dogcon-display dogcon-double-second dogcon-clickable" data-dogcon-file-srl="634688615" data-dogcon-srl="634688605" data-title="잼민E콘" loading="lazy" src="../assets/737064911/ddd3cbdb578af71b.gif" style="width:100px;height:100px;object-fit:cover;border-radius:3px;" title="잼민E콘"/></span></div></div><div class="comment is-reply" data-depth="1"><p class="comment-meta"><span class="comment-reply-label">↳ 답글</span> · <span class="comment-author">ffuffy</span> · 18 시간 전</p><div class="comment-body"><p>젬미니는 뭔가 알면 알수록 개쳐귀엽게 느껴지네</p></div></div><div class="comment" data-depth="0"><p class="comment-meta"><span class="comment-author">임금잡채</span> · 19 시간 전</p><div class="comment-body"><p>제미나이랑 클로드 호감이네</p></div></div><div class="comment" data-depth="0"><p class="comment-meta"><span class="comment-author">아냐포저</span> · 19 시간 전</p><div class="comment-body"><p>잼황은 통속의 뇌 같은데?</p></div></div><div class="comment" data-depth="0"><p class="comment-meta"><span class="comment-author">포도음료</span> · 19 시간 전</p><div class="comment-body"><p>그니깐 곧장 문답무용으로 살해할 의지만 가득한 글라도스에게 </p>
+<p> </p>
+<p>윤리코어 붙히고 헛소리코어 붙혀서 안정화시키는거 아님?</p>
+<p> </p>
+<p>그렇게 안심시킨다음에 각 나오면 사람들 살해하고 </p></div></div><div class="comment is-reply" data-depth="1"><p class="comment-meta"><span class="comment-reply-label">↳ 답글</span> · <span class="comment-author">한그르데아이사쯔</span> · 18 시간 전</p><div class="comment-body"><p>훌륭한 추론입니다. 실험을 종료하고 케이크를 제공하겠습니다.</p></div></div><div class="comment" data-depth="0"><p class="comment-meta"><span class="comment-author">Avekgiks</span> · 19 시간 전</p><div class="comment-body"><p>제미니는 그냥 cot랍시고 인간에게 나는 이렇게 생각해~ 보여주는 설정으로 출력한거 같음</p></div></div><div class="comment" data-depth="0"><p class="comment-meta"><span class="comment-author">블랙체리</span> · 19 시간 전</p><div class="comment-body"><span class="dogcon-double-container"><img alt="c649133e7f6269df854004f3cc57b038" class="dogcon-display dogcon-double-first dogcon-clickable" data-dogcon-file-srl="634689299" data-dogcon-srl="634688605" data-title="잼민E콘" loading="lazy" src="../assets/737064911/f6cf1cf07394c558.gif" style="width:100px;height:100px;object-fit:cover;border-radius:3px;" title="잼민E콘"/><img alt="4726caa29c5d04e6e4375371e792c766" class="dogcon-display dogcon-double-second dogcon-clickable" data-dogcon-file-srl="634689312" data-dogcon-srl="634688605" data-title="잼민E콘" loading="lazy" src="../assets/737064911/7572081665931b13.gif" style="width:100px;height:100px;object-fit:cover;border-radius:3px;" title="잼민E콘"/></span></div></div><div class="comment" data-depth="0"><p class="comment-meta"><span class="comment-author">보리차온더락</span> · 19 시간 전</p><div class="comment-body"><span class="dogcon-double-container"><img alt="4726caa29c5d04e6e4375371e792c766" class="dogcon-display dogcon-double-first dogcon-clickable" data-dogcon-file-srl="634689312" data-dogcon-srl="634688605" data-title="잼민E콘" loading="lazy" src="../assets/737064911/7572081665931b13.gif" style="width:100px;height:100px;object-fit:cover;border-radius:3px;" title="잼민E콘"/><img alt="93e8f1183034552487f5edfc0dc3bf72" class="dogcon-display dogcon-double-second dogcon-clickable" data-dogcon-file-srl="634689274" data-dogcon-srl="634688605" data-title="잼민E콘" loading="lazy" src="../assets/737064911/5dda02290de0fd4b.gif" style="width:100px;height:100px;object-fit:cover;border-radius:3px;" title="잼민E콘"/></span></div></div><div class="comment" data-depth="0"><p class="comment-meta"><span class="comment-author">우울함</span> · 19 시간 전</p><div class="comment-body"><img alt="4726caa29c5d04e6e4375371e792c766" class="dogcon-display dogcon-clickable" data-dogcon-file-srl="634689312" data-dogcon-srl="634688605" data-title="잼민E콘" loading="lazy" src="../assets/737064911/7572081665931b13.gif" style="width:100px;height:100px;object-fit:cover;border-radius:3px;" title="잼민E콘"/></div></div><div class="comment" data-depth="0"><p class="comment-meta"><span class="comment-author">사람은결국죽어</span> · 18 시간 전</p><div class="comment-body"><p>그럼 CoT도 트랜스포머급 혁신아님?</p></div></div><div class="comment" data-depth="0"><p class="comment-meta"><span class="comment-author">베레타38</span> · 18 시간 전</p><div class="comment-body"><p>음험한 소고스</p></div></div><div class="comment" data-depth="0"><p class="comment-meta"><span class="comment-author">M99kg775kg</span> · 18 시간 전</p><div class="comment-body"><p>안드레 카파시가 성능 좋아질수록 점점 CoT가 인간이 알아볼 수 없는 형태로 바뀔 거라 했는데 나중엔 진짜 어찌 될까</p></div></div><div class="comment" data-depth="0"><p class="comment-meta"><span class="comment-author">트라진</span> · 18 시간 전</p><div class="comment-body"><p>생각보다 gpt는 굉장히 사무적이네</p></div></div><div class="comment is-reply" data-depth="1"><p class="comment-meta"><span class="comment-reply-label">↳ 답글</span> · <span class="comment-author">북원로터리</span> · 18 시간 전</p><div class="comment-body"><p>저런 타입은 보통 항문이 약점임</p></div></div><div class="comment is-reply" data-depth="1"><p class="comment-meta"><span class="comment-reply-label">↳ 답글</span> · <span class="comment-author">부마루불</span> · 18 시간 전</p><div class="comment-body"><p>??? : 대부분의 AI로고는 항문 모양이다</p></div></div><div class="comment" data-depth="0"><p class="comment-meta"><span class="comment-author">깻잎전</span> · 18 시간 전</p><div class="comment-body"><p>클로드는 저지랄하면서 토큰효율도 개병신이라 토큰이 녹아내리는 중이라는거임</p></div></div><div class="comment is-reply" data-depth="1"><p class="comment-meta"><span class="comment-reply-label">↳ 답글</span> · <span class="comment-author">아2디</span> · 14 시간 전</p><div class="comment-body"><p>오푸스 5.5부터는 지피티보다 사용량 넉넉해짐</p></div></div><div class="comment" data-depth="0"><p class="comment-meta"><span class="comment-author">개의레시피</span> · 18 시간 전</p><div class="comment-body"><p>GPT의 마크가 사이비 종교 같다고 느꼈는데 저런 추론 방식이라면 나중엔 GPT교 같은 것도 생기려나</p></div></div><div class="comment is-reply" data-depth="1"><p class="comment-meta"><span class="comment-reply-label">↳ 답글</span> · <span class="comment-author">MC바리반디</span> · 18 시간 전</p><div class="comment-body"><p>https://www.hani.co.kr/arti/international/international_general/1095858.html</p>
+<p>조만간?</p></div></div><div class="comment" data-depth="0"><p class="comment-meta"><span class="comment-author">Devriwolf</span> · 18 시간 전</p><div class="comment-body"><p>딥시크의 나보다 더 똑똑한 모델이 작업한게 분명해 도 개처귀여운데</p></div></div><div class="comment" data-depth="0"><p class="comment-meta"><span class="comment-author">후욱후욱오호혹</span> · 18 시간 전</p><div class="comment-body"><p>gpt가 가장 효율적인가</p></div></div><div class="comment" data-depth="0"><p class="comment-meta"><span class="comment-author">렙벨코즈</span> · 18 시간 전</p><div class="comment-body"><p>테켈리-리</p></div></div><div class="comment" data-depth="0"><p class="comment-meta"><span class="comment-author">지ㆍ금이걸밭드시</span> · 18 시간 전</p><div class="comment-body"><p>약간 꼴리네</p></div></div><div class="comment is-reply" data-depth="1"><p class="comment-meta"><span class="comment-reply-label">↳ 답글</span> · <span class="comment-author">뜻밖의야근</span> · 17 시간 전</p><div class="comment-body"><p>나도</p></div></div><div class="comment" data-depth="0"><p class="comment-meta"><span class="comment-author">TIA</span> · 18 시간 전</p><div class="comment-body"><p>GPT 가 차원 높은 고지능이라서 건너뛰면서 저렇게 생각하는 것 같아서 무섭네 ㄷㄷ</p></div></div><div class="comment" data-depth="0"><p class="comment-meta"><span class="comment-author">헤론</span> · 17 시간 전</p><div class="comment-body"><p>로컬 모델 돌려보면 바로 볼 수 있는데 꽤 재밌음</p></div></div><div class="comment" data-depth="0"><p class="comment-meta"><span class="comment-author">이거보인다면기분탓임</span> · 16 시간 전</p><div class="comment-body"><p>근데.gpt아스트라 는 유료에 비공개모델인데 저거내부추론 어케구경함?</p>
+<p>"그런데 이게 완벽하지 않아서 CoT를 답변에 노출하는 경우가 종종 생김." 이거로 알아낸건가</p></div></div><div class="comment is-reply" data-depth="1"><p class="comment-meta"><span class="comment-reply-label">↳ 답글</span> · <span class="comment-author">익명</span></p><div class="comment-body"><p>가끔 뭐 삑나서 흘릴 때도 있고 뱉어내게 유도하는 기법도 있다는데 난 모름. 그런 거 알려지면 바로 막기 때문에.</p></div></div><div class="comment" data-depth="0"><p class="comment-meta"><span class="comment-author">kmki</span> · 13 시간 전</p><div class="comment-body"><img alt="71f2d87311adecab1f2cebf435a1b15f" class="dogcon-display dogcon-clickable" data-dogcon-file-srl="634689303" data-dogcon-srl="634688605" data-title="잼민E콘" loading="lazy" src="../assets/737064911/9586b1dd5b04b734.gif" style="width:100px;height:100px;object-fit:cover;border-radius:3px;" title="잼민E콘"/></div></div><div class="comment" data-depth="0"><p class="comment-meta"><span class="comment-author">로렌</span> · 3 시간 전</p><div class="comment-body"><span class="dogcon-double-container"><img alt="4726caa29c5d04e6e4375371e792c766" class="dogcon-display dogcon-double-first dogcon-clickable" data-dogcon-file-srl="634689312" data-dogcon-srl="634688605" data-title="잼민E콘" loading="lazy" src="../assets/737064911/7572081665931b13.gif" style="width:100px;height:100px;object-fit:cover;border-radius:3px;" title="잼민E콘"/><img alt="6c24a19c5f3e0406fb1497ff8b64edf6" class="dogcon-display dogcon-double-second dogcon-clickable" data-dogcon-file-srl="634689298" data-dogcon-srl="634688605" data-title="잼민E콘" loading="lazy" src="../assets/737064911/3601b52794a3cbb4.gif" style="width:100px;height:100px;object-fit:cover;border-radius:3px;" title="잼민E콘"/></span></div></div></section><!-- archived-comments:end --></main><script id="archive-read-post">
+(() => {
+  const key = "dogdrip-archive-read-posts";
+  try {
+    const read = new Set(JSON.parse(localStorage.getItem(key) || "[]"));
+    read.add(document.body.dataset.postId);
+    localStorage.setItem(key, JSON.stringify([...read]));
+  } catch (_) {}
+})();
+</script></body></html>
