@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" referrerpolicy="no-referrer"><title>산타걸 장카설 · 개드립 아카이브</title>
+<style>body{margin:0;background:#111317;color:#e9edf2;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans KR",sans-serif}main{max-width:960px;min-height:100vh;margin:auto;padding:28px 24px 48px;background:#202329}.back,.source{color:#4ba3ff;text-decoration:none;font-size:14px}h1{margin:20px 0 0;color:#f6f8fa;font-size:25px;line-height:1.42}.meta{margin:10px 0 20px;color:#9aa3ae;border-bottom:1px solid #363b43;padding-bottom:18px;font-size:13px}.article{font-size:16px;line-height:1.72;overflow-wrap:anywhere}.article img,.article video{display:block;max-width:100%;height:auto;margin:10px auto}.article a{color:#4ba3ff}.archived-comments{margin-top:42px;border-top:1px solid #363b43;padding-top:22px}.archived-comments h2{margin:0 0 14px;font-size:18px}.comment{padding:14px 0;border-top:1px solid #30353c}.comment:first-of-type{border-top:0}.comment.is-reply{margin-left:34px;padding-left:16px;border-left:2px solid #4ba3ff;background:#1b1e23}.comment-reply-label{color:#4ba3ff;font-size:12px;font-weight:600}.comment-meta{margin:0 0 7px;color:#9aa3ae;font-size:13px}.comment-author{color:#e9edf2;font-weight:600}.comment-body{margin:0;white-space:pre-wrap;font-size:15px;line-height:1.6;overflow-wrap:anywhere}.comment-body img,.comment-body video{display:block;max-width:100%;height:auto;margin:8px 0}.comment-body a{color:#4ba3ff}@media(max-width:640px){main{padding:22px 16px 40px}h1{font-size:22px}.comment.is-reply{margin-left:18px;padding-left:12px}}</style></head>
+<body data-post-id="737399829"><main><a class="back" href="../index.html"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i> 목록으로</a><h1>산타걸 장카설</h1><p class="meta"><i class="fa-regular fa-thumbs-up" aria-hidden="true"></i> 31 · <i class="fa-regular fa-comment" aria-hidden="true"></i> 17 · 11 시간 전 · <a class="source" href="https://www.dogdrip.net/737399829" target="_blank" rel="noopener noreferrer">원문</a></p><article class="article"><div class="document_737399829_0 rhymix_content xe_content"><p>
+</p><video controls="" data-file-srl="737399830" poster="/dvs/d/26/11/30/6a09169842bc91ae934ed8b7e7978bb6.jpg" src="../assets/737399829/3e4bf8a251875798.mp4"></video>
+<p><!--#JSPLUGIN:handlebars--><script>
+	var poll_alert_lang = "설문에 응할 항목을 선택하여 주세요. (설문조사 마다 필수 선택항목이 다를 수 있습니다.)";
+	var poll_checkcount_lang = "필수 항목 수";
+	var poll_member_lang = "%s 항목을 선택한 사용자";
+	jQuery(document).ready(function() {
+			var data = {"caniadditem":false,"poll":{"is_polled":0,"poll_count":1782,"poll_type":0,"stop_date":"2026-12-30","poll":{"737399869":{"poll_index_srl":737399869,"title":"\uc7a5\uce74\uc124","checkcount":1,"poll_count":1782,"item":[{"poll_item_srl":737399870,"poll_index_srl":737399869,"title":"\uc7a5\uc6d0\uc601","poll_count":172,"add_user_srl":0,"my_item":false},{"poll_item_srl":737399871,"poll_index_srl":737399869,"title":"\uce74\ub9ac\ub098","poll_count":1542,"add_user_srl":0,"my_item":false},{"poll_item_srl":737399872,"poll_index_srl":737399869,"title":"\uc124\uc724","poll_count":68,"add_user_srl":0,"my_item":false}]}},"poll_srl":737399868}};
+			if (data.poll.is_polled == 0) {
+				loadRxDefaultPoll(737399868,data);
+			}
+			else {
+				loadRxDefaultPollResult(737399868,data);
+			}
+		});
+</script>
+<div class="rx_poll_default_wrap" style="width:400px">
+<div class="pollWidget" id="poll_737399868" style="display:none;">
+<script id="entry-template-737399868" type="text/x-handlebars-template">
+			{{#each questions as |question questionid|}}
+				<div class="poll_vote">
+					<input type="hidden" name="checkcount_{{question.poll_index_srl}}" value="{{question.checkcount}}" />
+					<div class="title">Q : {{question.title}}</div>
+
+					{{#if question.isMultipleChoice}}
+					<div class="checkcount">
+	필수 항목 수 : {{question.checkcount}}
+					</div>
+					{{/if}}
+
+					{{#each question.items as |item itemid|}}
+					<div class="poll_item">
+						<label for="item_{{item.poll_item_srl}}">
+							{{#if question.isMultipleChoice}}
+							<input type="checkbox" name="item_{{question.poll_srl}}_{{question.poll_index_srl}}" value="{{item.poll_item_srl}}" id="item_{{item.poll_item_srl}}" />
+							{{else}}
+							<input type="radio" name="item_{{question.poll_srl}}_{{question.poll_index_srl}}" value="{{item.poll_item_srl}}" id="item_{{item.poll_item_srl}}" />
+							{{/if}}
+							{{item.title}}
+						</label>
+						{{#if item.my_item}}
+						<input type="button" value="x" title="항목 삭제" onclick="deleteRxDefaultItem({{question.poll_srl}},{{question.poll_index_srl}},{{item.poll_item_srl}}); return false;" class="btn poll_item_delete" />
+						{{/if}}
+					</div>
+					{{/each}}
+					{{#if question.additem}}
+					<div class="poll_item_add">
+						<input type="text" name="new_item" id="new_item_{{question.poll_index_srl}}" class="poll_item_add" placeholder="항목을 추가할 수 있습니다." /> <input type="button" value="+" title="항목 추가" onclick="addRxDefaultItem({{question.poll_srl}},{{question.poll_index_srl}}); return false;" style="float: right;" class="btn poll_item_add" />
+					</div>
+					{{/if}}
+				</div>
+			{{/each}}
+		</script>
+<form action="/" method="post" onsubmit="return doRxDefaultPoll(this)"><input name="error_return_url" type="hidden" value="/737399829"/><input name="mid" type="hidden" value="dogdrip"/><input name="ruleset" type="hidden" value="poll"/>
+<input name="module" type="hidden" value="poll"/>
+<input name="act" type="hidden" value="procPoll"/>
+<input name="poll_srl" type="hidden" value="737399868"/>
+<input name="poll_srl_indexes" type="hidden" value=""/>
+<input name="skin" type="hidden" value=""/>
+<input name="success_return_url" type="hidden" value="/737399829"/>
+<input name="xe_validator_id" type="hidden" value="widgets/pollWidget/skins/default/form/737399868"/>
+<section class="rx_poll_default">
+<div class="rx_poll_header">
+<div style="float:left">
+	설문조사 종료일: <time class="rx_poll_h_strong" id="stop_date_737399868"></time>
+</div>
+</div>
+<div class="rx_poll_content" id="poll_content_737399868">
+</div>
+<div class="poll_button">
+<input class="btn" onclick="loadRxDefaultPollResult(737399868); return false;" type="button" value="결과 보기"/>
+<input class="btn" type="submit" value="설문 참여"/>
+</div>
+</section>
+</form>
+</div>
+<div class="pollWidget poll_box" id="poll_737399868_result" style="display:none;">
+<script id="entry-template-result-737399868" type="text/x-handlebars-template">
+			{{#each questions as |question questionid|}}
+			<div class="title">{{question.title}} ({{question.poll_count}})</div>
+			{{#each question.items as |item itemid|}}
+			<div class="rx_poll_default_item">
+				<div class="item_text">
+					{{#if question.showMembers}}
+					<strong>{{item.number}}</strong> <a href="#" onclick="showRxDefaultPollMember({{question.poll_srl}},{{item.poll_item_srl}});return false;">{{item.title}}</a>
+					{{else}}
+					<strong>{{item.number}}</strong> {{item.title}}
+					{{/if}}
+				</div>
+
+				<div class="item_bar">
+					{{#if item.isVote}}
+						<div class="item_bar" title="{{item.per}}%" style="width:{{item.per}}%;height:22px;">&nbsp;</div>
+					{{else}}
+						<div class="item_bar" style="width:1px;height:22px;">&nbsp;</div>
+					{{/if}}
+					<div class="item_bar_text">{{item.poll_count}}</strong> ({{item.per}}%)</div>
+				</div>
+			</div>
+			{{/each}}
+			{{/each}}
+		</script>
+<script id="entry-template-members-737399868" type="text/x-handlebars-template">
+			{{#each members as |member memberid|}}
+			{{#if member.isImage}}
+			<li><img src="{{member.profile_image}}" width="16" height="16" /> <a href="#popup_menu_area" class="member_{{member.member_srl}}" onclick="return false">{{member.nick_name}}</a></li>
+			{{else}}
+			<li><img class="dummy" src="{{dummy_profile}}" width="16" height="16" /> <a href="#popup_menu_area" class="member_{{member.member_srl}}" onclick="return false">{{member.nick_name}}</a></li>
+			{{/if}}
+			{{/each}}
+			{{#if isPage}}
+			<input type="button" id="btn_load_more_{{poll_item_srl}}" value="더보기" onclick="showRxDefaultPollMemberNext({{poll_srl}},{{poll_item_srl}});return false;" style="width:100%;" class="btn" />
+			{{/if}}
+		</script>
+<section class="rx_poll_default">
+<div class="rx_poll_header">
+<div style="float:left">
+	설문조사 종료일: <time class="rx_poll_h_strong" id="stop_date_result_737399868"></time>
+</div>
+<div style="float:right">
+	참가자: <span class="rx_poll_h_strong" id="poll_count_result_737399868"></span>
+</div>
+</div>
+<div class="rx_poll_content" id="poll_content_737399868_result">
+</div>
+<div class="rx_poll_footer" id="poll_737399868_result_button" style="width:100%;display: none;">
+<div class="poll_button">
+<input class="btn" onclick="loadRxDefaultPoll(737399868); return false;" type="button" value="투표 화면으로 가기"/>
+</div>
+</div>
+<div class="rx_poll_footer" id="poll_737399868_gotoresult_button" style="width:100%;display: none;">
+<div class="poll_button">
+<input class="btn" onclick="loadRxDefaultPollResult(737399868); return false;" type="button" value="결과 보기"/>
+</div>
+</div>
+</section>
+</div>
+</div>
+</p>
+<p> </p></div></article><!-- archived-comments:start --><section class="archived-comments"><h2><i class="fa-regular fa-comments" aria-hidden="true"></i> 댓글</h2><p class="comment-meta">수집 당시 댓글 17개</p><div class="comment" data-depth="0"><p class="comment-meta"><span class="comment-author">작은타우렌</span> · 12 시간 전</p><div class="comment-body"><p>지금 카리나랑 싸울려면 251031 장원영 데려와야한다</p></div></div><div class="comment" data-depth="0"><p class="comment-meta"><span class="comment-author">주3회운동</span> · 12 시간 전</p><div class="comment-body"><p>이뻐도 압도적인 미드는 거스를수없다...</p></div></div><div class="comment" data-depth="0"><p class="comment-meta"><span class="comment-author">자니02</span> · 12 시간 전</p><div class="comment-body"><p>난 장원영이 그렇게까지 이쁜가?? 잘 모르겠음 왜 그렇게 빨아주는지 모르겠음 비율좋은거는 인정</p></div></div><div class="comment is-reply" data-depth="1"><p class="comment-meta"><span class="comment-reply-label">↳ 답글</span> · <span class="comment-author">sksjwu</span> · 12 시간 전</p><div class="comment-body"><p>나한텐 설윤이 그렇게 느껴짐 예쁜건 맞는데 저정도 최상위권이랑 비빌건가? 싶음</p></div></div><div class="comment" data-depth="0"><p class="comment-meta"><span class="comment-author">사슴맛치커리</span> · 12 시간 전</p><div class="comment-body"><p>설윤은 무대도 아닌데 의도적 엿먹이기 아니냐 ㅋㅋㅋ</p></div></div><div class="comment" data-depth="0"><p class="comment-meta"><span class="comment-author">김채원</span> · 12 시간 전</p><div class="comment-body"><p>얼굴은 설윤이 젤 이쁜거 같음</p>
+<p>기럭지 장</p>
+<p>몸매    카</p>
+<p>얼굴    설</p></div></div><div class="comment" data-depth="0"><p class="comment-meta"><span class="comment-author">우오오오왕</span> · 12 시간 전</p><div class="comment-body"><p>둘다 나가있어</p></div></div><div class="comment" data-depth="0"><p class="comment-meta"><span class="comment-author">민둥이</span> · 12 시간 전</p><div class="comment-body"><p>감히 평가할 미모들이 아니신데</p></div></div><div class="comment" data-depth="0"><p class="comment-meta"><span class="comment-author">드립조절장애</span> · 12 시간 전</p><div class="comment-body"><p>몸매때문에 어흐어흐 해서 차이나는듯</p></div></div><div class="comment" data-depth="0"><p class="comment-meta"><span class="comment-author">카레참치</span> · 12 시간 전</p><div class="comment-body"><p>장카설? 그게 급이 맞나;</p></div></div><div class="comment" data-depth="0"><p class="comment-meta"><span class="comment-author">신창섭</span> · 12 시간 전</p><div class="comment-body"><p>자연미인이 최고야 ㅋㅋ</p></div></div><div class="comment is-reply" data-depth="1"><p class="comment-meta"><span class="comment-reply-label">↳ 답글</span> · <span class="comment-author">익명</span></p><div class="comment-body"><p>장원영같은 성형은 그닥이긴해 ㅋㅋ</p></div></div><div class="comment" data-depth="0"><p class="comment-meta"><span class="comment-author">비숑은산책중</span> · 12 시간 전</p><div class="comment-body"><p>카리나가 성격도 좋아서 좋아.</p></div></div><div class="comment" data-depth="0"><p class="comment-meta"><span class="comment-author">진시항S2</span> · 10 시간 전</p><div class="comment-body"><p>솔직히 설은 이제 빼고 리즈 넣자</p></div></div><div class="comment" data-depth="0"><p class="comment-meta"><span class="comment-author">예수보지</span> · 10 시간 전</p><div class="comment-body"><p>중국 한국 일본 느낌나네</p></div></div><div class="comment" data-depth="0"><p class="comment-meta"><span class="comment-author">비온뒤무지개</span> · 2 시간 전</p><div class="comment-body"><p>장원영 솔직히 화장빨 아닌가...화장 지우면 카리나나 안유진이한테 못비빌듯</p></div></div><div class="comment" data-depth="0"><p class="comment-meta"><span class="comment-author">극한의씹쌉거유폭유육덕충</span> · 1 시간 전</p><div class="comment-body"><p>솔직히 이번건 카리나 압승</p></div></div></section><!-- archived-comments:end --></main><script id="archive-read-post">
+(() => {
+  const key = "dogdrip-archive-read-posts";
+  try {
+    const read = new Set(JSON.parse(localStorage.getItem(key) || "[]"));
+    read.add(document.body.dataset.postId);
+    localStorage.setItem(key, JSON.stringify([...read]));
+  } catch (_) {}
+})();
+</script></body></html>
