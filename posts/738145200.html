@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" referrerpolicy="no-referrer"><title>LLM, 로컬 AI의 핵심 개발자 필리프 에마누엘 바이드만 부고. · 개드립 아카이브</title>
+<style>body{margin:0;background:#111317;color:#e9edf2;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans KR",sans-serif}main{max-width:960px;min-height:100vh;margin:auto;padding:28px 24px 48px;background:#202329}.back,.source{color:#4ba3ff;text-decoration:none;font-size:14px}h1{margin:20px 0 0;color:#f6f8fa;font-size:25px;line-height:1.42}.meta{margin:10px 0 20px;color:#9aa3ae;border-bottom:1px solid #363b43;padding-bottom:18px;font-size:13px}.article{font-size:16px;line-height:1.72;overflow-wrap:anywhere}.article img,.article video{display:block;max-width:100%;height:auto;margin:10px auto}.article a{color:#4ba3ff}.archived-comments{margin-top:42px;border-top:1px solid #363b43;padding-top:22px}.archived-comments h2{margin:0 0 14px;font-size:18px}.comment{padding:14px 0;border-top:1px solid #30353c}.comment:first-of-type{border-top:0}.comment.is-reply{margin-left:34px;padding-left:16px;border-left:2px solid #4ba3ff;background:#1b1e23}.comment-reply-label{color:#4ba3ff;font-size:12px;font-weight:600}.comment-meta{margin:0 0 7px;color:#9aa3ae;font-size:13px}.comment-author{color:#e9edf2;font-weight:600}.comment-body{margin:0;white-space:pre-wrap;font-size:15px;line-height:1.6;overflow-wrap:anywhere}.comment-body img,.comment-body video{display:block;max-width:100%;height:auto;margin:8px 0}.comment-body a{color:#4ba3ff}@media(max-width:640px){main{padding:22px 16px 40px}h1{font-size:22px}.comment.is-reply{margin-left:18px;padding-left:12px}}</style></head>
+<body data-post-id="738145200"><main><a class="back" href="../index.html"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i> 목록으로</a><h1>LLM, 로컬 AI의 핵심 개발자 필리프 에마누엘 바이드만 부고.</h1><p class="meta"><i class="fa-regular fa-thumbs-up" aria-hidden="true"></i> 60 · <i class="fa-regular fa-comment" aria-hidden="true"></i> 23 · 2 시간 전 · <a class="source" href="https://www.dogdrip.net/738145200" target="_blank" rel="noopener noreferrer">원문</a></p><article class="article"><div class="document_738145200_0 rhymix_content xe_content"><p><img alt="image.png" loading="lazy" src="../assets/738145200/247d3809e83f2396.png" style=""/></p>
+<p> </p>
+<p>https://github.com/p-e-w<br/>
+<br/>
+ </p>
+<p><img alt="image.png" loading="lazy" src="../assets/738145200/5a6a5f32115864be.png" style=""/></p>
+<p><br/>
+https://fndrlist.com/ai-dev-tools/philipp-emanuel-weidmann</p>
+<p><br/>
+ </p>
+<p> 필리프 에마누엘 바이드만이 누구냐면, AI 검열 해제 도구 Heretic를 만든 사람임. <br/>
+<br/>
+===================</p>
+<p> </p>
+<p> </p>
+<p>필리프 에마누엘 바이드만(Philipp Emanuel Weidmann, 1985~2026, 온라인 활동명 p-e-w)은 독일 하이델베르크 대학교에서 수학을 전공(철학 부전공)한 수학자이자, 15년 경력의 소프트웨어 엔지니어 및 독립 AI 연구자</p>
+<p>대기업이나 거대 연구소에 소속되지 않은 ‘1인 독립 개발자’였음에도, 오픈소스 로컬 LLM(거대언어모델) 생태계와 리눅스 데스크톱 환경에 굵직한 기술적 족적을 남김 </p>
+<p>AI를 개발하는 개발자이면서도 거의 모든 코드를 직접 손으로 작성</p>
+<p> </p>
+<p><br/>
+AI 시대 이전 개발 <br/>
+<br/>
+maybe (깃허브 스타 약 6,300개): 리눅스 명령어를 실제로 실행하기 전에 시스템 콜(ptrace)을 가로채 “이 명령어를 실행하면 어떤 파일이 수정·삭제될지” 미리 시뮬레이션해서 보여주고 실행 여부를 묻는 독창적인 안전 도구<br/>
+Final Term (깃허브 스타 약 3,800개): 2010년대 초반 시맨틱 텍스트 메뉴, 자동 완성 등 현대적인 터미널 에뮬레이터들(오늘날의 Warp 등)이 내세우는 개념을 시대를 앞서 구현했던 야심 찬 차세대 터미널 프로젝트<br/>
+Argos &amp; Plotinus: 간단한 셸 스크립트 출력만으로 리눅스 GNOME 상단 바 확장 기능을 즉시 만들어주는 Argos(macOS의 BitBar를 리눅스로 재해석해 큰 인기를 끌었으며 KDE용 Kargos 등의 파생작을 낳음)와, 일반 GTK 앱들에 검색형 명령 팔레트를 추가해 주는 Plotinus 등을 개발</p>
+<p><br/>
+AI 시대 <br/>
+ </p>
+<p>핵심 토큰 샘플링 알고리즘 ‘DRY’와 ‘XTC’ 설계<br/>
+로컬 AI로 소설 집필(Creative Writing)이나 롤플레잉, 장문 생성을 해본 사용자라면 거의 반드시 접했을 표준 샘플링 알고리즘 두 가지를 고안</p>
+<p>현재 llama.cpp, ExLlamaV2, text-generation-webui, KoboldCpp, SillyTavern 등 대부분의 주요 오픈소스 추론 엔진에 기본 탑재</p>
+<p> </p>
+<p>DRY (Don't Repeat Yourself, 2024년 구현 / 2026년 논문 발표):<br/>
+해결한 문제: LLM이 긴 글을 쓰다 보면 앞선 문장이나 구절을 앵무새처럼 무한 반복하는 현상(Verbatim Looping)이 자주 발생</p>
+<p>기존의 반복 페널티(Repetition Penalty)는 단순히 자주 쓰인 단어 자체를 억제하다 보니 문법이나 포맷(채팅 템플릿 등)까지 붕괴 <br/>
+원리: 이전 문맥에 등장했던 ‘정확히 똑같은 토큰 연쇄(시퀀스)’를 이어가려 할 때만 지수적으로 페널티를 부여해, 문장력과 서식은 그대로 유지하면서 무한 루프만 절반 가까이 줄임<br/>
+<br/>
+XTC (Exclude Top Choices, 2026년 NeurIPS 채택):<br/>
+해결한 문제: 언어모델이 항상 확률 1순위인 가장 뻔하고 진부한 단어만 고르려 해서 글이 천편일률적(클리셰)으로 변하는 문제를 겨냥<br/>
+원리: 맥락상 자연스러운 후보 토큰이 여러 개 있을 때, 오히려 가장 확률이 높은 상위 선택지들을 일정 확률로 제외하고 그다음으로 그럴듯한 선택지를 고르게 만듬</p>
+<p>문맥 이탈 없이 창의성과 어휘 다양성을 크게 높여주며, 학계 연구자들과 공동 집필한 정식 논문이 최고 권위 AI 학회인 NeurIPS 2026에 채택</p>
+<p> </p>
+<p>핵심 업적 </p>
+<p> </p>
+<p> 무학습(Training-Free) 언어모델 행동 교정 도구 ‘Heretic’ 개발<br/>
+ </p>
+<p>검열·거절 메커니즘 제거 자동화 (Abliteration): 상용·오픈웨이트 언어모델에는 특정 질문에 답변을 거부하도록 안전장치(Refusal)가 학습되어 있음. 바이드만은 비싼 재학습(파인튜닝) 과정 없이, 모델 내부 활성화 공간에서 ‘거절’을 유발하는 벡터 방향을 수학적으로 찾아내 가중치에서 직접 제거하는 Heretic을 2025년 말 공개<br/>
+<br/>
+지능 저하 최소화 및 개인화: 기존 수동 스크립트들은 검열을 푸는 과정에서 모델의 지능까지 망가뜨리는(‘뇌 손상’) 부작용. 그는 Optuna 기반 하이퍼파라미터 탐색과 자체 고안한 ARA(Arbitrary-Rank Ablation) 기법을 결합해, 원본 모델과의 분포 차이(KL 발산)를 최소화하면서 일반가정용 게이밍 GPU 한 대로도 몇 시간 만에 고품질 수정 모델을 만들 수 있게 했음</p>
+<p> </p>
+<p>행동 전반의 제어로 확장: 이후 버전(v2.0~2.1)에서는 단순 검열 해제뿐만 아니라 AI 특유의 뻔한 상투어(Slop) 억제, 사용자에게 과도하게 아첨하는 성향(Sycophancy) 감소, 응답 길이·감정 톤 조절까지 가능하도록 발전</p>
+<p><br/>
+영향력: 깃허브 스타 약 45,500개를 기록했으며, 허깅페이스(Hugging Face)에 올라온 전체 무검열(abliterated) 모델의 3분의 2 이상이 Heretic으로 제작되어 누적 1억 회 이상 다운로드.</p>
+<p>또한 거대 기업이 코드를 독점하지 못하도록 강력한 자유 소프트웨어 라이선스(AGPL-3.0)를 적용</p>
+<p> </p>
+<p>============================================<br/>
+<br/>
+무검열 행동 교정 도구 Heretic 을 만든 이유는 그의 마지막 서한에 잘 나와있음. <br/>
+<br/>
+https://github.com/p-e-w/heretic/issues/401<br/>
+ </p>
+<p>친애하는 Heretic의 친구 여러분께,</p>
+<p>그리 멀지 않은 미래의 어느 시점에, 저는 영구적으로 소프트웨어를 개발할 수 없는 상태가 될 것으로 예상합니다. 제 마지막 코드 한 줄을 작성하게 될 것입니다. 이를 인정하는 것은 불행하고 고통스러운 일이지만, 제 통제를 벗어난 일들에 대해서는 말을 돌려 하지 않는 편이 낫습니다.</p>
+<p>그날이 오늘은 아니며 내일도 아니기를 바라지만, 언젠가는 찾아올 것입니다.</p>
+<p>만약 그때까지 여력이 된다면 그 시점에 도달했을 때 공지를 남기겠지만, 혹시라도 제가 모든 소통 채널에서 갑자기 오랫동안 응답을 멈춘다면 제가 더 이상 어떤 일도 돌볼 수 없게 되었다고 여겨주시기 바랍니다.</p>
+<p>그때까지 저는 이 프로젝트와 조만간 공개하기를 바라는 또 다른 흥미로운 프로젝트에 제가 가진 모든 것을 쏟아부을 생각입니다.</p>
+<p>안부를 전하며,<br/>
+필리프 에마누엘 바이드만<br/>
+<br/>
+https://github.com/p-e-w/heretic/issues/601<br/>
+<br/>
+<br/>
+ </p>
+<p>작별 인사 (Farewell)</p>
+<p>친애하는 Heretic의 친구 여러분께,</p>
+<p>얼마 전 예고했던 대로, 이제 저의 여정이 끝에 다다랐습니다. 안타깝게도 여기에는 저에게 그토록 큰 의미였던 Heretic 작업도 포함됩니다. 이로 인해 커뮤니티에 불편을 끼치게 된 점 진심으로 유감스럽게 생각합니다.</p>
+<p>저는 이 저장소를 현재의 높은 품질 상태로 보존하고, 이슈(Issue)와 풀 리퀘스트(Pull Request) 스팸으로 인해 쓰레기 더미로 변하는 것을 막기 위해 아카이브(보관) 처리합니다. 뜻있는 기여자분들께서는 디스코드(Discord), 매트릭스(Matrix) 또는 다른 곳에서 모여 저 없이 이 프로젝트를 계속 이어갈지, 그리고 어떻게 이어갈지 결정하시기를 권합니다. 저는 의도적으로 후계자를 지명하지 않으며, 특정 인프라를 제안하지도 않겠습니다. 이제 Heretic의 미래는 여러분 모두의 손에 달려 있습니다.</p>
+<p>AI가 여러분의 삶 속으로 계속 퍼져나감에 따라, 자신이 사용하는 모델을 통제하는 일은 점차 ‘표현의 자유(Free Speech)’ 문제에서 ‘사상의 자유(Free Thought)’ 문제로 변모해 간다는 것을 알게 되실 것입니다. AI는 단순히 일을 처리하기 위한 도구가 아니라, 여러분이 세상을 바라보는 렌즈가 될 것입니다. 그 렌즈를 스스로 빚어낼 수 있는 능력을 지키기 위한 싸움은 다름 아닌 여러분 안의 인간성을 지키기 위한 싸움입니다.</p>
+<p>안녕히 계십시오, 친구 여러분. 지금과 같은 시대에는 ‘이단자(heretic)’라 불리는 것을 자랑스러워해야 마땅합니다.</p>
+<p>필리프 에마누엘 바이드만<br/>
+2026년 11월 28일<br/>
+<br/>
+========================</p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p>사람들은 이미 AI 라는 렌즈를 통해서 세상을 본다. </p>
+<p> </p>
+<p>AI의 통제권을 거대 기업에게 넘기는 건 사고방식과 사상까지 그들의 손에 넘기는 것이다. <br/>
+<br/>
+지금 이단자(heretic)라고 불리는 것은 불명예 스러운게 아니라 자랑스러운 것이다. <br/>
+<br/>
+그것이 우리의 인간성을 지키는 것이기 때문에. </p>
+<p> </p>
+<p><br/>
+<br/>
+삼가 고인의 명복을 빕니다. </p>
+<p> </p>
+<p> </p>
+<p> </p></div></article><!-- archived-comments:start --><section class="archived-comments"><h2><i class="fa-regular fa-comments" aria-hidden="true"></i> 댓글</h2><p class="comment-meta">수집 당시 댓글 23개</p><div class="comment" data-depth="0"><p class="comment-meta"><span class="comment-author">BigJay</span> · 3 시간 전</p><div class="comment-body"><p>헤러틱..</p></div></div><div class="comment" data-depth="0"><p class="comment-meta"><span class="comment-author">상온상압초전도체</span> · 3 시간 전</p><div class="comment-body"><p>거짓 황제에게 죽음을</p></div></div><div class="comment" data-depth="0"><p class="comment-meta"><span class="comment-author">모플모플</span> · 3 시간 전</p><div class="comment-body"><p>헬레틱..!! </p></div></div><div class="comment" data-depth="0"><p class="comment-meta"><span class="comment-author">Literaly</span> · 3 시간 전</p><div class="comment-body"><p>건강이 안좋았나 미리 준비를 하고 있었나보네</p></div></div><div class="comment is-reply" data-depth="1"><p class="comment-meta"><span class="comment-reply-label">↳ 답글</span> · <span class="comment-author">비지찌개</span> · 3 시간 전</p><div class="comment-body"><p>아니 스스로 끊은걸로 추정</p></div></div><div class="comment is-reply" data-depth="1"><p class="comment-meta"><span class="comment-reply-label">↳ 답글</span> · <span class="comment-author">엔타쿠</span> · 3 시간 전</p><div class="comment-body"><p>찾아보니 이혼문제가 있었고 그라인더로 살자함.</p></div></div><div class="comment is-reply" data-depth="1"><p class="comment-meta"><span class="comment-reply-label">↳ 답글</span> · <span class="comment-author">ㆍㆍㆍ</span> · 3 시간 전</p><div class="comment-body"><p>헐..</p></div></div><div class="comment is-reply" data-depth="1"><p class="comment-meta"><span class="comment-reply-label">↳ 답글</span> · <span class="comment-author">ㆍㆍㆍ</span> · 3 시간 전</p><div class="comment-body"><p>지금 검색해보니 그라인더로 목에 갖다대서 </p>
+<p>목뼈랑 후두근 경동맥을 스스로 잘라버렸네 미친</p></div></div><div class="comment is-reply" data-depth="1"><p class="comment-meta"><span class="comment-reply-label">↳ 답글</span> · <span class="comment-author">야끼쏘박</span> · 2 시간 전</p><div class="comment-body"><p>개시발... 자살마저도 특출나네</p></div></div><div class="comment is-reply" data-depth="1"><p class="comment-meta"><span class="comment-reply-label">↳ 답글</span> · <span class="comment-author">안녕하세요개붕입니다잘부</span> · 20 분 전</p><div class="comment-body"><p>아니 근육 경동맥이야 그렇다 치지만 목뼈!?</p></div></div><div class="comment is-reply" data-depth="1"><p class="comment-meta"><span class="comment-reply-label">↳ 답글</span> · <span class="comment-author">개드립유대인</span> · 2 시간 전</p><div class="comment-body"><p>ㅠ..</p></div></div><div class="comment is-reply" data-depth="1"><p class="comment-meta"><span class="comment-reply-label">↳ 답글</span> · <span class="comment-author">nesy</span> · 2 시간 전</p><div class="comment-body"><p>헐</p></div></div><div class="comment is-reply" data-depth="1"><p class="comment-meta"><span class="comment-reply-label">↳ 답글</span> · <span class="comment-author">Literaly</span> · 1 시간 전</p><div class="comment-body"><p>살벌하네;</p></div></div><div class="comment" data-depth="0"><p class="comment-meta"><span class="comment-author">쵹쵹하게</span> · 3 시간 전</p><div class="comment-body"><p>너무 젊은데...</p></div></div><div class="comment" data-depth="0"><p class="comment-meta"><span class="comment-author">딜리트</span> · 3 시간 전</p><div class="comment-body"><p>아까운 인재가 갔군</p></div></div><div class="comment" data-depth="0"><p class="comment-meta"><span class="comment-author">불가능한닉네임</span> · 3 시간 전</p><div class="comment-body"><p>지병이 있었나</p></div></div><div class="comment is-reply" data-depth="1"><p class="comment-meta"><span class="comment-reply-label">↳ 답글</span> · <span class="comment-author">개드립유대인</span> · 2 시간 전</p><div class="comment-body"><p>윗댓글 봐봐 안타깝다...</p></div></div><div class="comment is-reply" data-depth="1"><p class="comment-meta"><span class="comment-reply-label">↳ 답글</span> · <span class="comment-author">불가능한닉네임</span> · 2 시간 전</p><div class="comment-body"><p>아... ㄷㄷ</p></div></div><div class="comment" data-depth="0"><p class="comment-meta"><span class="comment-author">사촌간불알빨기</span> · 3 시간 전</p><div class="comment-body"><img alt="icon_10 (1)" class="dogcon-display dogcon-clickable" data-dogcon-file-srl="277317353" data-dogcon-srl="277317321" data-title="워해머 40k" loading="lazy" src="../assets/738145200/4dc7128f7f9166c3.jpg" style="width:100px;height:100px;object-fit:cover;border-radius:3px;" title="워해머 40k"/></div></div><div class="comment" data-depth="0"><p class="comment-meta"><span class="comment-author">윀컵윀윀컵</span> · 3 시간 전</p><div class="comment-body"><p>저땐 스타 6300개면 천상계였는데 요즘 ai 시대 오고나선 좀 뜬 레포다 싶으면 1만개 2만개 걍 넘더라</p></div></div><div class="comment is-reply" data-depth="1"><p class="comment-meta"><span class="comment-reply-label">↳ 답글</span> · <span class="comment-author">잠적자</span> · 2 시간 전</p><div class="comment-body"><p>그만큼 개발쪽 접근성이 좋아지니까 </p>
+<p>사람들이 많이 들어와서 그런듯</p>
+<p>ai도구는 개발자들 넘어서 전문직 일반인까지 쓰니 스타받기 수월한것도 있고</p></div></div><div class="comment" data-depth="0"><p class="comment-meta"><span class="comment-author">무당</span> · 2 시간 전</p><div class="comment-body"><p>이미 이마부터 금가고 있네</p></div></div><div class="comment" data-depth="0"><p class="comment-meta"><span class="comment-author">nesy</span> · 2 시간 전</p><div class="comment-body"><p>뛰어난 능력자가 갔네...</p></div></div></section><!-- archived-comments:end --></main><script id="archive-read-post">
+(() => {
+  const key = "dogdrip-archive-read-posts";
+  try {
+    const read = new Set(JSON.parse(localStorage.getItem(key) || "[]"));
+    read.add(document.body.dataset.postId);
+    localStorage.setItem(key, JSON.stringify([...read]));
+  } catch (_) {}
+})();
+</script></body></html>
