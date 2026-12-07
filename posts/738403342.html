@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" referrerpolicy="no-referrer"><title>딥시크, 화웨이 가속기 Ascend 성능 및 수익공개 · 개드립 아카이브</title>
+<style>body{margin:0;background:#111317;color:#e9edf2;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans KR",sans-serif}main{max-width:960px;min-height:100vh;margin:auto;padding:28px 24px 48px;background:#202329}.back,.source{color:#4ba3ff;text-decoration:none;font-size:14px}h1{margin:20px 0 0;color:#f6f8fa;font-size:25px;line-height:1.42}.meta{margin:10px 0 20px;color:#9aa3ae;border-bottom:1px solid #363b43;padding-bottom:18px;font-size:13px}.article{font-size:16px;line-height:1.72;overflow-wrap:anywhere}.article img,.article video{display:block;max-width:100%;height:auto;margin:10px auto}.article a{color:#4ba3ff}.archived-comments{margin-top:42px;border-top:1px solid #363b43;padding-top:22px}.archived-comments h2{margin:0 0 14px;font-size:18px}.comment{padding:14px 0;border-top:1px solid #30353c}.comment:first-of-type{border-top:0}.comment.is-reply{margin-left:34px;padding-left:16px;border-left:2px solid #4ba3ff;background:#1b1e23}.comment-reply-label{color:#4ba3ff;font-size:12px;font-weight:600}.comment-meta{margin:0 0 7px;color:#9aa3ae;font-size:13px}.comment-author{color:#e9edf2;font-weight:600}.comment-body{margin:0;white-space:pre-wrap;font-size:15px;line-height:1.6;overflow-wrap:anywhere}.comment-body img,.comment-body video{display:block;max-width:100%;height:auto;margin:8px 0}.comment-body a{color:#4ba3ff}@media(max-width:640px){main{padding:22px 16px 40px}h1{font-size:22px}.comment.is-reply{margin-left:18px;padding-left:12px}}</style></head>
+<body data-post-id="738403342"><main><a class="back" href="../index.html"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i> 목록으로</a><h1>딥시크, 화웨이 가속기 Ascend 성능 및 수익공개</h1><p class="meta"><i class="fa-regular fa-thumbs-up" aria-hidden="true"></i> 51 · <i class="fa-regular fa-comment" aria-hidden="true"></i> 2 · 2 시간 전 · <a class="source" href="https://www.dogdrip.net/738403342" target="_blank" rel="noopener noreferrer">원문</a></p><article class="article"><div class="document_738403342_0 rhymix_content xe_content"><p><img alt="deepseek-revealed-huaweis-ascend-950dt-inference-efficiency-v0-lwebrl0wqy4i1.jpeg" loading="lazy" src="../assets/738403342/9b46dc8df1a1e304.jpeg" style=""/></p>
+<p>950DT는 화웨이에서 개발 및 생산하는 최신 AI연산기로, 자체 아키텍처인 다빈치 시리즈 기반임. 그걸 16개 묶은 노드와 경쟁사(는 누가봐도 엔비디아) 제품 노드로 서빙했을때, 각각 성능과 수익편차를 공개함.</p>
+<p> </p>
+<p>수치로만 보면 뭐 우리 병신이에요 광고하는건가 싶은데, 이게 의외로 의미있는 수치들임.</p>
+<p> </p>
+<p>그게 뭔가하면, 화웨이 가속기만으로도 서빙했을때 '수익이 난다' 라는거임</p>
+<p> </p>
+<p><img alt="YlaBxrRGrP-TKzI1Ff5bZv4R6lHAdeMiQsxK-2pbHNUgxlu6xNuIXOBB2x4zIk76dbu7AXHsDJQp3niNEzzVIA.webp" loading="lazy" src="../assets/738403342/833708dfdcad3524.webp" style=""/></p>
+<p>뭔 줫병신같은 소리임 그럼 그전에는 수익이 안 났냐?</p>
+<p>나도 시진핑 양심만큼 났음.</p>
+<p> </p>
+<p>화웨이가 엔비디아/암드쪽에 비해 업력도 짧고 설계도 구린건 둘째치고, 대중제재 쳐맞으면서 파운드리는 SMIC로 제약을 먹으니 아무리 최선단을 써도 7nm가 최선(참고로 7nm가 SADP/QP로 수익성 나오게 찍을 수 있는 마지노선임)이다보니 전성비가 병신임. 7nm가 얼마 안 된거같지만, 그 유명한 전력으로 성능을 뽑아서 화끈했다던 30시리즈(Ampere)가 하프노드지만 명칭상 8nm였음. 4nm 밑으로 가면서 집적도를 올려 캐시 왕창 때려박은 40시리즈(Ada)부터 좀 정상적인 전력소모가 나왔는데, 그것도 블랙웰 넘어가면서 H200 H300 이런 놈들은 다시 전력먹는 돼지가 됨. 말이 헛샜는데, 섹스황하고 리사쑤가 그 짬밥으로도 전력돼지 양산하는데 레거시노드로 어떻게든 성능내보려고 똥꼬쇼하다보니 진짜 미친듯이 전기 퍼먹는 전열기를 만들어낸거임. </p>
+<p><img alt="FNkGPALcunEV1W2m.jpg" loading="lazy" src="../assets/738403342/7cd33f2b53aae90d.jpg" style=""/></p>
+<p>거기에 더해 보통 이런 연산카드들은 한대만 운용하는게 아니라, 보드 하나에 4개 8개 16개 묶어서 한대가 들어가고, 그것들을 또 클러스터링을 함. 특히 프론티어 LLM의 상징이다 싶은 1M 컨텍스트같은 초장문처리는 이런 클러스터가 필수인데, 또 이 클러스터링 기술이 ㅈ이 아님.</p>
+<p><img alt="UIPKPKLXJBEVBCTBGTDOVM4LWM.png" loading="lazy" src="../assets/738403342/01bb58d492d07bce.png" style=""/></p>
+<p>기존 화웨이 클러스터는 뻑하면 통신오류로 파이프라인이 터지거나, 레이턴시(지연)이 뒤지게 늘어나거나, 분산처리가 이상해서 한쪽에 몰빵하고 폭사하거나 개 지랄을 하기로 유명했는데, 그게 일단 어느정도 해결됨. 그리고 딥시크쪽도 어센더 구린거 아니까 특성에 맞게 최적화를 했는데, 극단적인 KV캐싱으로 연산량을 줄여 딸리는 성능을 커버치고, P/D 처리도 각각 나누어 메모리 대역폭빨로 딸리는 성능을 커버침.</p>
+<p> </p>
+<p>이제 버스 거의 도착해서 뭉뚱그리자면 hbm도 고적층 안 되니까 자체적인 규격으로 수직 대신 수평으로 쌓거나 대역폭 몰빵하는 식으로 지들 딸리는 성능 커버치는 방향으로 감</p>
+<p><img alt="PGT20261204041301009_P4.jpg" loading="lazy" src="../assets/738403342/d2eabbec9a50323c.jpg" style=""/></p>
+<p>존슨왕이 이번에 청문회에서 '시장 파이를 뺏기지 않으려면 계속 팔아야 한다 그들이 우리를 의존하게 만들어야한다' 라는 주장에 굉장히 부정적으로만 바라보는 사람들이 있던데, 다른 산업과 마찬가지로 극단적인 통제를 해도 하려는 의지가 너무 강하면 되려 역효과로 자립하게 되는 상황이 필연적으로 온다는거임.</p>
+<p> </p>
+<p>바이든 시절부터 어떻게든 레이저로 지지고 볶고 해서 병신만든 버전이라도 기를 쓰고 중국에 수출하려던게 엔비디아 생태계에 락인시키려는 의도였고, 제재가 강화되면서 우회수입으로 현 수요는 어떻게든 커버치면서 자체기술을 확보하려는 중국 ai굴기의 중간성적표정도 되지 않을까 싶음</p>
+<p> </p>
+<p>뭐 나도 반절 정도는 동의하지만 또 계속 팔면 그걸로 ai개발 가속화가 되니 진퇴불능 사면초가 기호지세 모든 사자성어를 다 쏟아부어도 표현하기 애매한 상황이 아닐까 싶은 모습</p></div></article><!-- archived-comments:start --><section class="archived-comments"><h2><i class="fa-regular fa-comments" aria-hidden="true"></i> 댓글</h2><p class="comment-meta">수집 당시 댓글 2개</p><div class="comment" data-depth="0"><p class="comment-meta"><span class="comment-author">RSI</span> · 2 시간 전</p><div class="comment-body"><p>근데 이미 늦은듯 agi 레이스는 미국이 먼저 도달할것같음 격차 극복하기전에 미국이 선점하고 담글것같다</p></div></div><div class="comment" data-depth="0"><p class="comment-meta"><span class="comment-author">선원</span> · 2 시간 전</p><div class="comment-body"><p>걍 안파는게 무조건나음 저 똥꼬쇼가 인류전체측면에서도 좋은게 우회기술 만들면서 기존에 시도 안했던 새로운 무언가가 나올수도 있고똥꼬쇼 자체가 트라이 비용과 스트레스임 걍 딸깍못하게하는게 3000배나음</p>
+<p> </p>
+<p>팔아서 종속시켜야한다는 개병신소리인게 기술빼쳐먹고 리버스엔지리어링하고 증류시도를 계속 시도하면서 자립시도하다가 성공하면 어차피 자립할놈들임</p>
+<p> </p>
+<p>엔비디아 주주와 주식충들 젠슨황빼면 그냥 안파는게 무조건 낫다는 결론밖에 없음</p></div></div></section><!-- archived-comments:end --></main><script id="archive-read-post">
+(() => {
+  const key = "dogdrip-archive-read-posts";
+  try {
+    const read = new Set(JSON.parse(localStorage.getItem(key) || "[]"));
+    read.add(document.body.dataset.postId);
+    localStorage.setItem(key, JSON.stringify([...read]));
+  } catch (_) {}
+})();
+</script></body></html>
