@@ -13,7 +13,7 @@ import urllib.request
 from zoneinfo import ZoneInfo
 
 STATUS_PATH = 'automation-status.json'
-START_HOUR = 10
+START_HOUR = 21
 ACTIVE = {'queued', 'in_progress', 'pending', 'waiting', 'requested'}
 
 
