@@ -139,7 +139,12 @@ def wait_until_collection():
     target = current.replace(hour=START_HOUR, minute=0, second=0, microsecond=0)
     delay = max(0, (target - current).total_seconds())
     if delay > 20 * 60:
-        raise RuntimeError('Unexpected schedule time; refusing an hours-long runner wait.')
+# A run delayed past midnight looks hours early for today's target,
+        # but it is really yesterday's run arriving late. Collect now
+        # instead of failing; the guard only exists to avoid idle waits.
+        print(f'Schedule delayed past midnight; starting collection now '
+              f'instead of waiting {delay / 3600:.1f}h for {START_HOUR:02d}:00.', flush=True)
+        return
     if delay:
         print(f'Preparing for {START_HOUR:02d}:00 {current.tzinfo}; collection starts in {delay:.0f}s.', flush=True)
         time.sleep(delay)
