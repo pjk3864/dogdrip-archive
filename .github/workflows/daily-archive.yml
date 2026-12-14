@@ -3,8 +3,8 @@ run-name: Daily Dogdrip Archive (${{ inputs.pending_only && 'pending retry' || '
 
 on:
   schedule:
-    # Bangkok UTC+7: daily 10:00. GitHub may delay scheduled execution.
-    - cron: "0 3 * * *"
+    # Bangkok UTC+7: daily 21:00. GitHub may delay scheduled execution.
+    - cron: "0 14 * * *"
   workflow_dispatch:
     inputs:
       pending_only:
