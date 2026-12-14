@@ -163,18 +163,18 @@ class DailyArchiveTests(unittest.TestCase):
             browser.return_value.get.assert_called_once()
             wait.return_value.until.assert_called_once()
 
-    def test_collection_marker_requires_completion_after_ten_bangkok(self):
+    def test_collection_marker_requires_completion_at_or_after_nine_pm_bangkok(self):
         zone = datetime.timezone(datetime.timedelta(hours=7), "Asia/Bangkok")
-        current = datetime.datetime(2026, 11, 12, 12, tzinfo=zone)
+        current = datetime.datetime(2026, 11, 12, 22, tzinfo=zone)
         status = {"local_date": "2026-11-12", "timezone": "Asia/Bangkok",
-                  "completed_at": "2026-11-12T09:59:00+07:00"}
+                  "completed_at": "2026-11-12T20:59:00+07:00"}
         self.assertFalse(automation_health.healthy_today(status, current))
-        status["completed_at"] = "2026-11-12T10:00:00+07:00"
+        status["completed_at"] = "2026-11-12T21:00:00+07:00"
         self.assertTrue(automation_health.healthy_today(status, current))
 
-    def test_recovery_before_ten_does_not_start_collection(self):
+    def test_recovery_before_nine_pm_does_not_start_collection(self):
         zone = datetime.timezone(datetime.timedelta(hours=7), "Asia/Bangkok")
-        current = datetime.datetime(2026, 11, 12, 9, 59, tzinfo=zone)
+        current = datetime.datetime(2026, 11, 12, 20, 59, tzinfo=zone)
         with patch.object(automation_health, "now_local", return_value=current), \
              patch.object(automation_health, "archive_sha", return_value="saved"), \
              patch.object(automation_health, "public_manifest", return_value={"archive_sha": "saved"}), \
