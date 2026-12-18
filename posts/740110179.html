@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" referrerpolicy="no-referrer"><title>DeepSeek-V4.1-Flash-1214는 로컬로 하지 말고 사서 쓰세요~(2부) · 개드립 아카이브</title>
+<style>body{margin:0;background:#111317;color:#e9edf2;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans KR",sans-serif}main{max-width:960px;min-height:100vh;margin:auto;padding:28px 24px 48px;background:#202329}.back,.source{color:#4ba3ff;text-decoration:none;font-size:14px}h1{margin:20px 0 0;color:#f6f8fa;font-size:25px;line-height:1.42}.meta{margin:10px 0 20px;color:#9aa3ae;border-bottom:1px solid #363b43;padding-bottom:18px;font-size:13px}.article{font-size:16px;line-height:1.72;overflow-wrap:anywhere}.article img,.article video{display:block;max-width:100%;height:auto;margin:10px auto}.article a{color:#4ba3ff}.archived-comments{margin-top:42px;border-top:1px solid #363b43;padding-top:22px}.archived-comments h2{margin:0 0 14px;font-size:18px}.comment{padding:14px 0;border-top:1px solid #30353c}.comment:first-of-type{border-top:0}.comment.is-reply{margin-left:34px;padding-left:16px;border-left:2px solid #4ba3ff;background:#1b1e23}.comment-reply-label{color:#4ba3ff;font-size:12px;font-weight:600}.comment-meta{margin:0 0 7px;color:#9aa3ae;font-size:13px}.comment-author{color:#e9edf2;font-weight:600}.comment-body{margin:0;white-space:pre-wrap;font-size:15px;line-height:1.6;overflow-wrap:anywhere}.comment-body img,.comment-body video{display:block;max-width:100%;height:auto;margin:8px 0}.comment-body a{color:#4ba3ff}@media(max-width:640px){main{padding:22px 16px 40px}h1{font-size:22px}.comment.is-reply{margin-left:18px;padding-left:12px}}</style></head>
+<body data-post-id="740110179"><main><a class="back" href="../index.html"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i> 목록으로</a><h1>DeepSeek-V4.1-Flash-1214는 로컬로 하지 말고 사서 쓰세요~(2부)</h1><p class="meta"><i class="fa-regular fa-thumbs-up" aria-hidden="true"></i> 30 · <i class="fa-regular fa-comment" aria-hidden="true"></i> 34 · 10 시간 전 · <a class="source" href="https://www.dogdrip.net/740110179" target="_blank" rel="noopener noreferrer">원문</a></p><article class="article"><div class="document_740110179_0 rhymix_content xe_content"><p>DeepSeek-V4.1-Flash-1214는 로컬로 하지 말고 사서 쓰세요~(2부) </p>
+<p> </p>
+<p>언슬로스, 바솔트, 마그니튜트를 모두 확인하고 왔음. <br/>
+<br/>
+위에 적는 3줄 요약. <br/>
+<br/>
+1. 지난 체크의 100배 차이에 비해서 16배 차이로 줄어듬. <br/>
+<br/>
+2. 마그니튜트 엔진 + 언슬로스 팩이 성능이 제일 좋음. <br/>
+<br/>
+3. DeepSeek-V4.1-Flash-1214는 로컬로 하지 말고 사서 쓰세요~<br/>
+<br/>
+https://unsloth.ai/</p>
+<p><br/>
+<a href="https://www.dogdrip.net/links.php?url=https%3A%2F%2Fgithub.com%2Fjesdga95%2Fbasalt%2Fblob%2Fmain%2Fdocs%2Fmodels%2Fdeepseek41.md" rel="noreferrer noopener" target="_blank">https://github.com/jesdga95/basalt/blob/main/docs/models/deepseek41.md</a></p>
+<p> </p>
+<p><a href="https://www.dogdrip.net/links.php?url=https%3A%2F%2Fgithub.com%2Fmagnitudedev%2Fmagnitude" rel="noreferrer noopener" target="_blank">https://github.com/magnitudedev/magnitude</a></p>
+<p> </p>
+<p><img alt="image.png" loading="lazy" src="../assets/740110179/ecb6edfe1c54596f.png" style=""/></p>
+<p><br/>
+특히 자기가 속도 빠르다고 주장한 마그니튜트를 보고 두근두근 거리면서 세팅해봄. <br/>
+<br/>
+<br/>
+ 4가지의 각 세팅은 아래와 같음. <br/>
+<br/>
+ </p>
+<p><img alt="image.png" loading="lazy" src="../assets/740110179/9185f995e37218c5.png" style=""/></p>
+<p> </p>
+<p>언슬로스는 4병렬이 최고고, 바솔트와 마그니튜트는 16병렬이 가능했음. <br/>
+<br/>
+Basalt는 draft(투기적 디코딩) 카운터가 기록돼 있음<br/>
+<br/>
+Magnitude의  언슬로스 용 UD-IQ1_S는 drafter OFF(−20%), 전용 모델인 IQ2_XXS만 DSpark ON(+17%) 설정이 우수했음. <br/>
+<br/>
+Magnitude의 drafter(투기적 디코딩)은 전용 모델일 경우에만 성능이 좋아짐. <br/>
+<br/>
+문제는 깡 성능 자체가 범용 모델인 UD-IQ1_S가 전용 모델인 IQ2_XXS 보다 좋음. <br/>
+<br/>
+Magnitude에 UD-IQ1_S 설정을 하면 컨텍스트도 1m이 가능했음. </p>
+<p> </p>
+<p>그럼 결국 프로필과 디코드는 어느정도냐. <br/>
+ </p>
+<p><img alt="image.png" loading="lazy" src="../assets/740110179/a2c67eb11e8cc3bf.png" style=""/><br/>
+<br/>
+프로필은 마그니튜트 엔진 + 언슬로스 모델 하이브리드가 제일 빠름. <br/>
+<br/>
+그리고 제일 느린건 마그니튜트 엔진, 전용 모델, 전용 투기적 디코딩이 제일 느림.  <br/>
+<br/>
+ </p>
+<p><img alt="image.png" loading="lazy" src="../assets/740110179/5176e482a94af012.png" style=""/></p>
+<p> </p>
+<p>디코드의 경우는 바솔트가 제일 높고 언슬로스가 제일 낮음. <br/>
+<br/>
+하지만 최종적인 문제 해결 속도는 마그니튜트 엔진 + 언슬로스 모델이 제일 빠름 </p>
+<p> </p>
+<p><img alt="image.png" loading="lazy" src="../assets/740110179/b510bb283f2665dd.png" style=""/></p>
+<p> </p>
+<p>호스팅은 8초(20병렬), 80초(순차 처리) <br/>
+<br/>
+로컬은 언슬로스, 바솔트(순정), 마그니튜트(순정)은 모두 4병렬 처리가 최고 속도였고, <br/>
+<br/>
+호스팅 병렬대비 28~47배 차이가 남. <br/>
+<br/>
+호스팅 순차 대비로는 2.8~4.7배<br/>
+<br/>
+마그니튜트에 언슬로스 팩 넣은 건 16병렬 처리가 최고 속도였고 16배 차이남. <br/>
+<br/>
+호스팅 순차 대비로는 1.6배 속도였음. <br/>
+<br/>
+전체 속도는 다음과 같음. </p>
+<p><img alt="image.png" loading="lazy" src="../assets/740110179/b977d57aa2fc3b1a.png" style=""/></p>
+<p> </p>
+<p>이리저리 세팅해서 나름 빠르게 나오긴 했지만... </p>
+<p> </p>
+<p> </p>
+<p><img alt="image.png" loading="lazy" src="../assets/740110179/ecb6edfe1c54596f.png" style=""/></p>
+<p> </p>
+<p>여기에 비하면... </p>
+<p> </p>
+<p><img alt="image.png" data-dnv-applied="true" data-dnv-loaded="true" loading="lazy" src="../assets/740110179/4a483f962c29a4c5.png"/></p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p>1편 : (12~16gb vram / 64gb dram 필요) 대형 로컬 ai가 일반 게이밍 pc에서도 구동되기 시작함.   <a href="https://www.dogdrip.net/728784997">https://www.dogdrip.net/728784997</a><br/>
+2편 : (12~16gb vram / 64gb dram 필요) Strata 놈들은 763B 짜리 초거대 지능 DeepSeek-V4.1-Flash-1017도 구동시키기 시작했음. <a href="https://www.dogdrip.net/732031133">https://www.dogdrip.net/732031133</a></p>
+<p>3편 (8gb vram / 32~64gb dram 필요) 이제 8GB VRAM 그래픽카드로도 거대 로컬 AI를 작동시킬 수 있게 됨. <a href="https://www.dogdrip.net/733597102">https://www.dogdrip.net/733597102</a></p>
+<p>4편 (8gb vram / 32~64gb dram 필요) 아까 8GB로 180B 로컬 AI 실험후 가지고 오겠다는 결과값. <a href="https://www.dogdrip.net/733669901">https://www.dogdrip.net/733669901</a></p>
+<p>5편 젠슨황의 축출에 따른 로컬 ai 단종 설. <a href="https://www.dogdrip.net/734761542">https://www.dogdrip.net/734761542</a><br/>
+6편 8gb vram / 32gb dram 으로 중형 로컬 ai를 돌려보자. <a href="https://www.dogdrip.net/734775177">https://www.dogdrip.net/734775177</a></p>
+<p>7편 4gb vram / 16gb dram 으로 중소형 로컬 ai를 돌려보자. <a href="https://www.dogdrip.net/735059197">https://www.dogdrip.net/735059197</a><br/>
+8편 음란 마귀들을 위한 로컬 ai [uncensored] <a href="https://www.dogdrip.net/735106755">https://www.dogdrip.net/735106755</a><br/>
+9편 용량별 추천 로컬 ai 정리. <a href="https://www.dogdrip.net/735264117">https://www.dogdrip.net/735264117</a><br/>
+10편. 사양별 지원 로컬 ai 및 엔진 (26년 11월 25일 현재) <a href="https://www.dogdrip.net/736535478">https://www.dogdrip.net/736535478</a><br/>
+11편 내 컴퓨터에 맞는 로컬 ai와 엔진을 예측해보자. <a href="https://www.dogdrip.net/736700211">https://www.dogdrip.net/736700211</a><br/>
+12편 1070으로 로컬 ai를 돌려보자. <a href="https://www.dogdrip.net/736896920">https://www.dogdrip.net/736896920</a><br/>
+13편 떠오르는 강자 Basalt <a href="https://www.dogdrip.net/739321747">https://www.dogdrip.net/739321747</a><br/>
+14편 F1 7640HS LPDDR5 24GB 로컬 ai 세팅 후기. <a href="https://www.dogdrip.net/739466342">https://www.dogdrip.net/739466342</a></p>
+<p>15편 Basalt는 Strata 보다 3배는 빠르다! (vram 12gb가 필요한 이유)  <a href="https://www.dogdrip.net/739588351">https://www.dogdrip.net/739588351</a><br/>
+16편 로컬 ai로 그림 뽑는법 <a href="https://www.dogdrip.net/739666625">https://www.dogdrip.net/739666625</a><br/>
+17편 DeepSeek-V4.1-Flash-1214는 사서 쓰세요~ <a href="https://www.dogdrip.net/739875328">https://www.dogdrip.net/739875328</a></p>
+<p>18편 F1 7640HS LPDDR5 24GB 로컬 ai 세팅중 2부 <a href="https://www.dogdrip.net/740064495">https://www.dogdrip.net/740064495</a><br/>
+ </p>
+<p> </p></div></article><!-- archived-comments:start --><section class="archived-comments"><h2><i class="fa-regular fa-comments" aria-hidden="true"></i> 댓글</h2><p class="comment-meta">수집 당시 댓글 34개</p><div class="comment" data-depth="0"><p class="comment-meta"><span class="comment-author">감튀맛있어</span> · 19 시간 전</p><div class="comment-body"><img alt="075" class="dogcon-display dogcon-clickable" data-dogcon-file-srl="738696515" data-dogcon-srl="738696475" data-title="딥시크콘" loading="lazy" src="../assets/740110179/1419e0b02b9af305.jpg" style="width:100px;height:100px;object-fit:cover;border-radius:3px;" title="딥시크콘"/></div></div><div class="comment" data-depth="0"><p class="comment-meta"><span class="comment-author">나끼리</span> · 19 시간 전</p><div class="comment-body"><p>딥식이 가성비로 사서 쓸만한가? 지피티나 젬민이랑 비교하면 어떠려나</p></div></div><div class="comment is-reply" data-depth="1"><p class="comment-meta"><span class="comment-reply-label">↳ 답글</span> · <span class="comment-author">익명</span></p><div class="comment-body"><p>그냥 무료 찍먹만 해도 딥시크는 꽤 많이 줌 </p></div></div><div class="comment" data-depth="0"><p class="comment-meta"><span class="comment-author">번시켜먹음</span> · 19 시간 전</p><div class="comment-body"><p>사서쓰라는게 무슨말임? 로컬이 컴사서하는거아님?</p></div></div><div class="comment is-reply" data-depth="1"><p class="comment-meta"><span class="comment-reply-label">↳ 답글</span> · <span class="comment-author">익명</span></p><div class="comment-body"><p>로컬로 하지 말고 그냥 호스팅을 쓰는게 낫다고. </p></div></div><div class="comment" data-depth="0"><p class="comment-meta"><span class="comment-author">카에데카렌</span> · 17 시간 전</p><div class="comment-body"><p>Opus 5.5정도로 알짝딱깔센 음성인식 사진인식 되는 공개웨이트 모델이있음? 있다면 하드웨어 어느선에서 개인이 쓸수있어? 회사에 온프렘이나 사설 클라우드에서 설치해서 쓰려면 어느정도 예산이 필요한지 궁금하네 </p></div></div><div class="comment is-reply" data-depth="1"><p class="comment-meta"><span class="comment-reply-label">↳ 답글</span> · <span class="comment-author">익명</span></p><div class="comment-body"><p>Opus 5.5급은 프론티어 회사에만 있고, </p>
+<p> </p>
+<p>저건 소넷 5.5, gpt 6.2 sol, 제미나이4 네온 급 이라고 주장하긴 함. </p>
+<p> </p>
+<p>https://www.dogdrip.net/739741465</p></div></div><div class="comment is-reply" data-depth="1"><p class="comment-meta"><span class="comment-reply-label">↳ 답글</span> · <span class="comment-author">Vv연옥의사신vV</span> · 10 시간 전</p><div class="comment-body"><p>짱모델 중에 opus5.5 급 성능 나오는 놈은 없음. 다만 KIMI K3.1pro 가 2800B 파라미터라 오픈웨이트 모델 중에선 가장 범용지능 좋음. 개인이 돌리는건 불가능한 크기임.</p>
+<p>이미지인식은 요즘 웬만한 공개모델들 다 잘함. 내생각엔 적당한 모델 하나 잡고 음성인식은 따로 붙이는게 나을거같음</p></div></div><div class="comment" data-depth="0"><p class="comment-meta"><span class="comment-author">쀎쀎</span> · 11 시간 전</p><div class="comment-body"><span class="dogcon-double-container"><img alt="3. 터질듯한 지능" class="dogcon-display dogcon-double-first dogcon-clickable" data-dogcon-file-srl="736287489" data-dogcon-srl="736287485" data-title="잼황콘" loading="lazy" src="../assets/740110179/3dd144deaa94e52b.jpg" style="width:100px;height:100px;object-fit:cover;border-radius:3px;" title="잼황콘"/><img alt="42. 금처럼" class="dogcon-display dogcon-double-second dogcon-clickable" data-dogcon-file-srl="736287528" data-dogcon-srl="736287485" data-title="잼황콘" loading="lazy" src="../assets/740110179/8baba3b7ea718d9b.jpg" style="width:100px;height:100px;object-fit:cover;border-radius:3px;" title="잼황콘"/></span></div></div><div class="comment" data-depth="0"><p class="comment-meta"><span class="comment-author">눈팅10년만에가입함</span> · 11 시간 전</p><div class="comment-body"><p>페이블5.2만 쓰는데 로컬은 이거랑 비교하면 어느정도 수준임?</p></div></div><div class="comment is-reply" data-depth="1"><p class="comment-meta"><span class="comment-reply-label">↳ 답글</span> · <span class="comment-author">중갑부대1</span> · 11 시간 전</p><div class="comment-body"><p>페이블: 학점 3점 이상 대졸 사무직 직원</p>
+<p>딥시크: 온몸에 오푸스 문신한 중졸 딸배</p></div></div><div class="comment is-reply" data-depth="1"><p class="comment-meta"><span class="comment-reply-label">↳ 답글</span> · <span class="comment-author">Vv연옥의사신vV</span> · 10 시간 전</p><div class="comment-body"><p>딥시크1214가 클로드 하이쿠5.5 랑 소넷5.5 사이임</p>
+<p>고급수학과학 성능이 평균을 깎아먹는 편이고, 에이전틱코드 성능은 소넷5.5, GPT6.2sol에 근접하는 수치 내줌</p></div></div><div class="comment is-reply" data-depth="1"><p class="comment-meta"><span class="comment-reply-label">↳ 답글</span> · <span class="comment-author">눈팅10년만에가입함</span> · 10 시간 전</p><div class="comment-body"><p>소넷과 오퍼스만 비교해도 하늘과 땅이던데.. 오퍼스5.5 정도만 내줘도 좋겠는데</p></div></div><div class="comment is-reply" data-depth="1"><p class="comment-meta"><span class="comment-reply-label">↳ 답글</span> · <span class="comment-author">Vv연옥의사신vV</span> · 10 시간 전</p><div class="comment-body"><p>딥시크가 550B 라서 추측으로는 소넷보다 작은 모델일거임</p>
+<p>중국애들이 GPU가 부족하다 보니 네온 아스트라 페이블 같은 초대형모델은 개발할 엄두를 못내고</p>
+<p>대신 500B 전후의 경량급~중급모델을 집중적으로 개발하는 편임</p>
+<p> </p>
+<p>지피티 클로드 제미나이는 비공개모델이라 정보가 없지만, 오푸스 솔 이 2500B 전후고 네온 아스트라 페이블 은 4000~8000B 급 크기일거로 추정되고 있음</p></div></div><div class="comment" data-depth="0"><p class="comment-meta"><span class="comment-author">푸르고청정한세계를위하여</span> · 11 시간 전</p><div class="comment-body"><p>9070xt도 살려주세요</p></div></div><div class="comment is-reply" data-depth="1"><p class="comment-meta"><span class="comment-reply-label">↳ 답글</span> · <span class="comment-author">Vv연옥의사신vV</span> · 9 시간 전</p><div class="comment-body"><p>9070XT AI돌리기에 무척 좋은 물건임 시도해봐</p></div></div><div class="comment is-reply" data-depth="1"><p class="comment-meta"><span class="comment-reply-label">↳ 답글</span> · <span class="comment-author">푸르고청정한세계를위하여</span> · 8 시간 전</p><div class="comment-body"><p>이미 스트라타 돌리고는 있는데 본문에서 말하던 basalt는 지포스밖에 안된대서</p>
+<p> </p>
+<p>basalt가 그렇게 좋다던데</p></div></div><div class="comment is-reply" data-depth="1"><p class="comment-meta"><span class="comment-reply-label">↳ 답글</span> · <span class="comment-author">바람안분다</span> · 7 시간 전</p><div class="comment-body"><p>basalt 쓰고있는데 뭐 엄청 좋은진 모르겠던디 걍 속도 좀 빠른정도고</p></div></div><div class="comment is-reply" data-depth="1"><p class="comment-meta"><span class="comment-reply-label">↳ 답글</span> · <span class="comment-author">푸르고청정한세계를위하여</span> · 7 시간 전</p><div class="comment-body"><p>그 속도가 ㅈ나 중요하잖음</p></div></div><div class="comment is-reply" data-depth="1"><p class="comment-meta"><span class="comment-reply-label">↳ 답글</span> · <span class="comment-author">바람안분다</span> · 7 시간 전</p><div class="comment-body"><p>뭐 근데 잘 돌아가는데 글카 바꿀정도로 대단한 정돈 아니라는 거지 ㅋㅋㅋ</p></div></div><div class="comment" data-depth="0"><p class="comment-meta"><span class="comment-author">Elkori</span> · 11 시간 전</p><div class="comment-body"><img alt="933700308_18027009278954726_634537646550525543_n" class="dogcon-display dogcon-clickable" data-dogcon-file-srl="739256573" data-dogcon-srl="739256571" data-title="내가쓸고양이콘4" loading="lazy" src="../assets/740110179/bd4934443e59d212.jpg" style="width:100px;height:100px;object-fit:cover;border-radius:3px;" title="내가쓸고양이콘4"/></div></div><div class="comment" data-depth="0"><p class="comment-meta"><span class="comment-author">냐냐냐냥</span> · 11 시간 전</p><div class="comment-body"><p>qwen4 stq3.0 으로 빠르게 코드 쓰고 프론티어 모델에 검증받고 쓰는중.</p>
+<p>코드 짤때 먹는 토큰 비용 절약 많이됌</p></div></div><div class="comment is-reply" data-depth="1"><p class="comment-meta"><span class="comment-reply-label">↳ 답글</span> · <span class="comment-author">lIIIIl</span> · 10 시간 전</p><div class="comment-body"><p>로컬로 일반컴터 쓸려면 퀀 그게 최곤가?</p></div></div><div class="comment is-reply" data-depth="1"><p class="comment-meta"><span class="comment-reply-label">↳ 답글</span> · <span class="comment-author">Vv연옥의사신vV</span> · 10 시간 전</p><div class="comment-body"><p>qwen이라고 다 PC에 잘 들어가는건 아닌데 qwen4 35B 는 아무 컴퓨터에나 구겨넣기 좋고 성능좋아서 찾는사람많음</p>
+<p>직접 써보면 언어성능 포기하고 에이전트코딩에만 몰빵한 느낌 바로남</p>
+<p>한국어는 엉망인데 영어는 문제없어서 PC에서 돌리면서 고급모델한테 쥐어주는 용도로 딱임</p>
+<p>코드성능은 약간 떨어져도 한국어 무난한놈 찾을려면 inkling 2 mini 나 국산 Raon 1 mini 추천함</p></div></div><div class="comment is-reply" data-depth="1"><p class="comment-meta"><span class="comment-reply-label">↳ 답글</span> · <span class="comment-author">냐냐냐냥</span> · 10 시간 전</p><div class="comment-body"><p>일단 5080쓰는데 평균 170t/s 최고 500t/s 까지 작업의 난이도에 따라 다르지만 매우 쾌적함. 코드 작성 속도만 보면 프론티어 모델들 Fast설정 해둔 수준임.</p>
+<p>다만 양자화의 한계로 코드의 정밀성이 좀 떨어져서 2~3번 검증 해야 완벽해짐.</p>
+<p>그렇지만 워낙 빠르고 토큰 절약이 체감될정도로 느껴져서 워커로 사용하는건 최고인듯</p></div></div><div class="comment is-reply" data-depth="1"><p class="comment-meta"><span class="comment-reply-label">↳ 답글</span> · <span class="comment-author">Vv연옥의사신vV</span> · 10 시간 전</p><div class="comment-body"><p>모델 뭐 써? GSQ-RCO 양자화버전 아니라면 GSQ-RCO IQ3_S 로 바꿔보고</p>
+<p>strata 쓰는거라면 속도를 위해 품질을 희생하는 세팅이 많기 때문에 다른 엔진으로 바꿔보고 비교해보는것도 괜찮을듯함</p></div></div><div class="comment is-reply" data-depth="1"><p class="comment-meta"><span class="comment-reply-label">↳ 답글</span> · <span class="comment-author">냐냐냐냥</span> · 10 시간 전</p><div class="comment-body"><p>basalt 요즘 핫해서 ㅎ 그리고 속도가 가장 잘나와서</p></div></div><div class="comment is-reply" data-depth="1"><p class="comment-meta"><span class="comment-reply-label">↳ 답글</span> · <span class="comment-author">Vv연옥의사신vV</span> · 10 시간 전</p><div class="comment-body"><img alt="1fd5d70e5b4c4ecff5289746ec20c4db32a6720dbe73023ad07cc5b05bf5f.." class="dogcon-display dogcon-clickable" data-dogcon-file-srl="430531617" data-dogcon-srl="430531616" data-title="붕괴 댕청한 테레사콘" loading="lazy" src="../assets/740110179/369a49624f25f5b4.gif" style="width:100px;height:100px;object-fit:cover;border-radius:3px;" title="붕괴 댕청한 테레사콘"/></div></div><div class="comment is-reply" data-depth="1"><p class="comment-meta"><span class="comment-reply-label">↳ 답글</span> · <span class="comment-author">배부른배짱이</span> · 21 분 전</p><div class="comment-body"><p>엔비디아 5000번대 블랙웰이면 basalt 쪽 쓰는게 정배임 nvfp4 버전 쓰면되고</p>
+<p> </p></div></div><div class="comment" data-depth="0"><p class="comment-meta"><span class="comment-author">미네르바의부엉이</span> · 10 시간 전</p><div class="comment-body"><p>와드</p></div></div><div class="comment" data-depth="0"><p class="comment-meta"><span class="comment-author">닥치고폰은할부원금</span> · 7 시간 전</p><div class="comment-body"><p>음 뭔 소리인지 모르겠다 </p>
+<p>한달에 10만원 정도 낼꺼니깐 알아서 셋팅해줘</p></div></div><div class="comment" data-depth="0"><p class="comment-meta"><span class="comment-author">상황따라기분바뀜</span> · 5 시간 전</p><div class="comment-body"><p>외부유출 하면 안되는거 다룰땐 쩔수아님?</p></div></div><div class="comment" data-depth="0"><p class="comment-meta"><span class="comment-author">밀크쉐이크비빔밥</span> · 4 시간 전</p><div class="comment-body"><img alt="063" class="dogcon-display dogcon-clickable" data-dogcon-file-srl="738696511" data-dogcon-srl="738696475" data-title="딥시크콘" loading="lazy" src="../assets/740110179/7f738527c40a8a72.jpg" style="width:100px;height:100px;object-fit:cover;border-radius:3px;" title="딥시크콘"/></div></div><div class="comment" data-depth="0"><p class="comment-meta"><span class="comment-author">놔라!</span> · 3 시간 전</p><div class="comment-body"><p>정보에는 추천이야ㅏㅏ 개시글 댓글 보고 6.3 하고 네온한테 해 줘 해소 셋팅 완~</p></div></div></section><!-- archived-comments:end --></main><script id="archive-read-post">
+(() => {
+  const key = "dogdrip-archive-read-posts";
+  try {
+    const read = new Set(JSON.parse(localStorage.getItem(key) || "[]"));
+    read.add(document.body.dataset.postId);
+    localStorage.setItem(key, JSON.stringify([...read]));
+  } catch (_) {}
+})();
+</script></body></html>
