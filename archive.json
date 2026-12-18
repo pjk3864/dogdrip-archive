@@ -1,5 +1,18 @@
 [
   {
+    "id": "740328410",
+    "title": "오늘자 병무청 레전드",
+    "source_url": "https://www.dogdrip.net/740328410",
+    "thumbnail": "assets/740328410/897c3d37b0bdef62.jpg",
+    "votes": "21",
+    "comments": "15",
+    "published": "18 분 전",
+    "archived_at": "2026-12-18T18:34:37",
+    "archived_comment_count": 15,
+    "comment_archive_version": 3,
+    "comment_thread_version": 1
+  },
+  {
     "id": "740291513",
     "title": "블랙기업 출신이 화이트기업으로 이직하면 생기는 일",
     "source_url": "https://www.dogdrip.net/dogdrip/740291513?sort_index=popular&page=1",
@@ -180,18 +193,6 @@
     "comment_archive_version": 4
   },
   {
-    "id": "740257412",
-    "title": "한국 전투기 KF-21, 최종 원가 15.7% 감축 성공.",
-    "source_url": "https://www.dogdrip.net/dogdrip/740257412?sort_index=popular&page=1",
-    "thumbnail": "assets/740257412/f8794cfd47683beb.jpg",
-    "votes": "177",
-    "comments": "50",
-    "published": "7 시간 전",
-    "archived_at": "2026-12-18T21:47:11",
-    "archived_comment_count": 50,
-    "comment_archive_version": 4
-  },
-  {
     "id": "740257637",
     "title": "평범한 직장인이 이세계에 떨어지는 manhwa",
     "source_url": "https://www.dogdrip.net/dogdrip/740257637?sort_index=popular&page=1",
@@ -201,6 +202,18 @@
     "published": "7 시간 전",
     "archived_at": "2026-12-18T21:47:28",
     "archived_comment_count": 25,
+    "comment_archive_version": 4
+  },
+  {
+    "id": "740257412",
+    "title": "한국 전투기 KF-21, 최종 원가 15.7% 감축 성공.",
+    "source_url": "https://www.dogdrip.net/dogdrip/740257412?sort_index=popular&page=1",
+    "thumbnail": "assets/740257412/f8794cfd47683beb.jpg",
+    "votes": "177",
+    "comments": "50",
+    "published": "7 시간 전",
+    "archived_at": "2026-12-18T21:47:11",
+    "archived_comment_count": 50,
     "comment_archive_version": 4
   },
   {
@@ -336,18 +349,6 @@
     "comment_archive_version": 4
   },
   {
-    "id": "740238792",
-    "title": "의외로 잘모르는 무협에서 필연적인 것 (feat. 활협전)",
-    "source_url": "https://www.dogdrip.net/dogdrip/740238792?sort_index=popular&page=2",
-    "thumbnail": "assets/740238792/e004d4319a980040.jpg",
-    "votes": "121",
-    "comments": "11",
-    "published": "8 시간 전",
-    "archived_at": "2026-12-18T21:53:26",
-    "archived_comment_count": 11,
-    "comment_archive_version": 4
-  },
-  {
     "id": "740239214",
     "title": "???: 한국도 크리스마스에 케이크를 먹어?",
     "source_url": "https://www.dogdrip.net/dogdrip/740239214?sort_index=popular&page=2",
@@ -369,6 +370,18 @@
     "published": "9 시간 전",
     "archived_at": "2026-12-18T21:54:38",
     "archived_comment_count": 28,
+    "comment_archive_version": 4
+  },
+  {
+    "id": "740238792",
+    "title": "의외로 잘모르는 무협에서 필연적인 것 (feat. 활협전)",
+    "source_url": "https://www.dogdrip.net/dogdrip/740238792?sort_index=popular&page=2",
+    "thumbnail": "assets/740238792/e004d4319a980040.jpg",
+    "votes": "121",
+    "comments": "11",
+    "published": "8 시간 전",
+    "archived_at": "2026-12-18T21:53:26",
+    "archived_comment_count": 11,
     "comment_archive_version": 4
   },
   {
@@ -480,18 +493,6 @@
     "comment_archive_version": 4
   },
   {
-    "id": "740212796",
-    "title": "어설픈 젓가락문화권보다 더 동아시아적인국가",
-    "source_url": "https://www.dogdrip.net/dogdrip/740212796?sort_index=popular&page=3",
-    "thumbnail": "assets/740212796/80c67dde00668d6f.jpg",
-    "votes": "115",
-    "comments": "13",
-    "published": "11 시간 전",
-    "archived_at": "2026-12-18T22:02:10",
-    "archived_comment_count": 13,
-    "comment_archive_version": 4
-  },
-  {
     "id": "740213051",
     "title": "아기 예방접종으로 고민 중이라는 스레드 여성유저",
     "source_url": "https://www.dogdrip.net/dogdrip/740213051?sort_index=popular&page=3",
@@ -501,6 +502,18 @@
     "published": "11 시간 전",
     "archived_at": "2026-12-18T22:03:11",
     "archived_comment_count": 45,
+    "comment_archive_version": 4
+  },
+  {
+    "id": "740212796",
+    "title": "어설픈 젓가락문화권보다 더 동아시아적인국가",
+    "source_url": "https://www.dogdrip.net/dogdrip/740212796?sort_index=popular&page=3",
+    "thumbnail": "assets/740212796/80c67dde00668d6f.jpg",
+    "votes": "115",
+    "comments": "13",
+    "published": "11 시간 전",
+    "archived_at": "2026-12-18T22:02:10",
+    "archived_comment_count": 13,
     "comment_archive_version": 4
   },
   {
@@ -528,678 +541,6 @@
     "comment_archive_version": 4
   },
   {
-    "id": "740203131",
-    "title": "농담을 보면 지능이 보인다",
-    "source_url": "https://www.dogdrip.net/dogdrip/740203131?sort_index=popular&page=3",
-    "thumbnail": "assets/740203131/931ec236b4229e22.jpg",
-    "votes": "175",
-    "comments": "6",
-    "published": "11 시간 전",
-    "archived_at": "2026-12-18T22:03:56",
-    "archived_comment_count": 6,
-    "comment_archive_version": 4
-  },
-  {
-    "id": "740134584",
-    "title": "너네는 절대 어플로 여자 만나지마라",
-    "source_url": "https://www.dogdrip.net/dogdrip/740134584?sort_index=popular&page=5",
-    "thumbnail": "assets/740134584/2d1a9389fc05472b.jpg",
-    "votes": "88",
-    "comments": "5",
-    "published": "10 시간 전",
-    "archived_at": "2026-12-18T22:04:09",
-    "archived_comment_count": 5,
-    "comment_archive_version": 4
-  },
-  {
-    "id": "740103563",
-    "title": "공공기관이 지방으로 가면 절반이 그만둔다는 20대",
-    "source_url": "https://www.dogdrip.net/dogdrip/740103563?sort_index=popular&page=7",
-    "thumbnail": "assets/740103563/8f97987eaf44ae46.jpg",
-    "votes": "150",
-    "comments": "23",
-    "published": "1 일 전",
-    "archived_at": "2026-12-18T22:04:32",
-    "archived_comment_count": 23,
-    "comment_archive_version": 4
-  },
-  {
-    "id": "740099518",
-    "title": "둠스데이 진짜 솔직한 감상.jpg",
-    "source_url": "https://www.dogdrip.net/dogdrip/740099518?sort_index=popular&page=7",
-    "thumbnail": "assets/740099518/4fbba071c101e50a.jpg",
-    "votes": "164",
-    "comments": "22",
-    "published": "1 일 전",
-    "archived_at": "2026-12-18T22:04:43",
-    "archived_comment_count": 22,
-    "comment_archive_version": 4
-  },
-  {
-    "id": "740098610",
-    "title": "위암 걸린 작가를 정색하게 만든 댓글",
-    "source_url": "https://www.dogdrip.net/dogdrip/740098610?sort_index=popular&page=7",
-    "thumbnail": "assets/740098610/c2e9786ebe09484b.jpg",
-    "votes": "163",
-    "comments": "50",
-    "published": "1 일 전",
-    "archived_at": "2026-12-18T22:05:09",
-    "archived_comment_count": 50,
-    "comment_archive_version": 4
-  },
-  {
-    "id": "740097422",
-    "title": "40대 싱글은 진짜 없어 보인다",
-    "source_url": "https://www.dogdrip.net/dogdrip/740097422?sort_index=popular&page=7",
-    "thumbnail": "assets/740097422/91b8e0432ec3dd1e.jpg",
-    "votes": "204",
-    "comments": "21",
-    "published": "1 일 전",
-    "archived_at": "2026-12-18T22:05:21",
-    "archived_comment_count": 21,
-    "comment_archive_version": 4
-  },
-  {
-    "id": "740096993",
-    "title": "자기 아빠 결혼식에 가본 사람 있어? ( 내용 길음 )",
-    "source_url": "https://www.dogdrip.net/dogdrip/740096993?sort_index=popular&page=7",
-    "thumbnail": "assets/740096993/4cafeb3a0d3a35f3.jpg",
-    "votes": "196",
-    "comments": "20",
-    "published": "1 일 전",
-    "archived_at": "2026-12-18T22:10:12",
-    "archived_comment_count": 20,
-    "comment_archive_version": 4
-  },
-  {
-    "id": "740097132",
-    "title": "친형과 이상하게 똑같네요",
-    "source_url": "https://www.dogdrip.net/dogdrip/740097132?sort_index=popular&page=7",
-    "thumbnail": "assets/740097132/290a44cffecb5836.jpg",
-    "votes": "150",
-    "comments": "46",
-    "published": "1 일 전",
-    "archived_at": "2026-12-18T22:10:56",
-    "archived_comment_count": 46,
-    "comment_archive_version": 4
-  },
-  {
-    "id": "740093960",
-    "title": "AI 활용 미쳤다는 어제 영재발굴단 나온 남자 아이",
-    "source_url": "https://www.dogdrip.net/dogdrip/740093960?sort_index=popular&page=7",
-    "thumbnail": "assets/740093960/bb05718db5e32685.jpg",
-    "votes": "86",
-    "comments": "30",
-    "published": "1 일 전",
-    "archived_at": "2026-12-18T22:14:48",
-    "archived_comment_count": 30,
-    "comment_archive_version": 4
-  },
-  {
-    "id": "740092614",
-    "title": "대한민국 법률에서 '가족' 이 가지는 힘",
-    "source_url": "https://www.dogdrip.net/dogdrip/740092614?sort_index=popular&page=7",
-    "thumbnail": "assets/740092614/2edd60cfd165f591.jpg",
-    "votes": "196",
-    "comments": "4",
-    "published": "1 일 전",
-    "archived_at": "2026-12-18T22:15:14",
-    "archived_comment_count": 4,
-    "comment_archive_version": 4
-  },
-  {
-    "id": "740090437",
-    "title": "현재 속 터지는 Ai 근황",
-    "source_url": "https://www.dogdrip.net/dogdrip/740090437?sort_index=popular&page=7",
-    "thumbnail": "assets/740090437/66701f7b8b1bc786.jpg",
-    "votes": "180",
-    "comments": "1",
-    "published": "1 일 전",
-    "archived_at": "2026-12-18T22:15:32",
-    "archived_comment_count": 1,
-    "comment_archive_version": 4
-  },
-  {
-    "id": "740087171",
-    "title": "모두가 공감하는 마블 히어로 영화의 현 상황",
-    "source_url": "https://www.dogdrip.net/dogdrip/740087171?sort_index=popular&page=7",
-    "thumbnail": "assets/740087171/4134e3003ff15e2a.jpg",
-    "votes": "175",
-    "comments": "30",
-    "published": "1 일 전",
-    "archived_at": "2026-12-18T22:15:44",
-    "archived_comment_count": 30,
-    "comment_archive_version": 4
-  },
-  {
-    "id": "740055443",
-    "title": "일본 난치병 어린이가 한국어를 배우는 이유",
-    "source_url": "https://www.dogdrip.net/dogdrip/740055443?sort_index=popular&page=7",
-    "thumbnail": "assets/740055443/6147b9668f405c1b.jpg",
-    "votes": "121",
-    "comments": "5",
-    "published": "1 일 전",
-    "archived_at": "2026-12-18T22:17:58",
-    "archived_comment_count": 5,
-    "comment_archive_version": 4
-  },
-  {
-    "id": "740086399",
-    "title": "강남 '천룡인' 아파트로 직접 배달해본 기자.jpg",
-    "source_url": "https://www.dogdrip.net/dogdrip/740086399?sort_index=popular&page=7",
-    "thumbnail": "assets/740086399/27fc9e75507c093f.jpg",
-    "votes": "208",
-    "comments": "35",
-    "published": "1 일 전",
-    "archived_at": "2026-12-18T22:18:16",
-    "archived_comment_count": 35,
-    "comment_archive_version": 4
-  },
-  {
-    "id": "740085970",
-    "title": "대한항공 직원들 \"망한 아시아나 출신, 인정해라…찐댄인 척 역겹다\" 조롱.news",
-    "source_url": "https://www.dogdrip.net/dogdrip/740085970?sort_index=popular&page=7",
-    "thumbnail": "assets/740085970/27d85c7f0bd99f39.jpg",
-    "votes": "123",
-    "comments": "19",
-    "published": "1 일 전",
-    "archived_at": "2026-12-18T22:18:28",
-    "archived_comment_count": 19,
-    "comment_archive_version": 4
-  },
-  {
-    "id": "740085230",
-    "title": "영국 측에서 한국군에게 경고날린 이유 레전드",
-    "source_url": "https://www.dogdrip.net/dogdrip/740085230?sort_index=popular&page=7",
-    "thumbnail": "assets/740085230/2f69a5ab71f12352.jpg",
-    "votes": "138",
-    "comments": "48",
-    "published": "1 일 전",
-    "archived_at": "2026-12-18T22:19:00",
-    "archived_comment_count": 48,
-    "comment_archive_version": 4
-  },
-  {
-    "id": "740081577",
-    "title": "[속보] 둠스데이 반응에 마블 케빈 파이기 긴급 회의 돌입",
-    "source_url": "https://www.dogdrip.net/dogdrip/740081577?sort_index=popular&page=7",
-    "thumbnail": "assets/740081577/aaaa5495629c90c4.jpg",
-    "votes": "145",
-    "comments": "35",
-    "published": "1 일 전",
-    "archived_at": "2026-12-18T22:19:11",
-    "archived_comment_count": 35,
-    "comment_archive_version": 4
-  },
-  {
-    "id": "740080243",
-    "title": "1억 왜 못 만듦? 6개월만에 만드는데",
-    "source_url": "https://www.dogdrip.net/dogdrip/740080243?sort_index=popular&page=8",
-    "thumbnail": "assets/740080243/832d0df67d964b4a.jpg",
-    "votes": "207",
-    "comments": "1",
-    "published": "1 일 전",
-    "archived_at": "2026-12-18T22:19:24",
-    "archived_comment_count": 1,
-    "comment_archive_version": 4
-  },
-  {
-    "id": "740078661",
-    "title": "푸바오 통곡이 알바인 이유.jpg",
-    "source_url": "https://www.dogdrip.net/dogdrip/740078661?sort_index=popular&page=8",
-    "thumbnail": "assets/740078661/f06770b42e3df17a.jpg",
-    "votes": "243",
-    "comments": "33",
-    "published": "1 일 전",
-    "archived_at": "2026-12-18T22:19:39",
-    "archived_comment_count": 33,
-    "comment_archive_version": 4
-  },
-  {
-    "id": "740078784",
-    "title": "'청담 르엘'을 찐부자들이 더 비웃는 이유",
-    "source_url": "https://www.dogdrip.net/dogdrip/740078784?sort_index=popular&page=8",
-    "thumbnail": "assets/740078784/d7f76ffca6fc2316.jpg",
-    "votes": "186",
-    "comments": "42",
-    "published": "1 일 전",
-    "archived_at": "2026-12-18T22:20:08",
-    "archived_comment_count": 42,
-    "comment_archive_version": 4
-  },
-  {
-    "id": "740077790",
-    "title": "암컷아저씨 근황.jpg",
-    "source_url": "https://www.dogdrip.net/dogdrip/740077790?sort_index=popular&page=8",
-    "thumbnail": "assets/740077790/424b8ecd2c4c258b.jpg",
-    "votes": "116",
-    "comments": "6",
-    "published": "1 일 전",
-    "archived_at": "2026-12-18T22:20:41",
-    "archived_comment_count": 6,
-    "comment_archive_version": 4
-  },
-  {
-    "id": "740077813",
-    "title": "누나에 환상 가지는 새끼들 개역겨움ㅋㅋㅋㅋㅋ",
-    "source_url": "https://www.dogdrip.net/dogdrip/740077813?sort_index=popular&page=8",
-    "thumbnail": "assets/740077813/88636887654ab25b.jpg",
-    "votes": "95",
-    "comments": "10",
-    "published": "1 일 전",
-    "archived_at": "2026-12-18T22:21:31",
-    "archived_comment_count": 10,
-    "comment_archive_version": 4
-  },
-  {
-    "id": "740076666",
-    "title": "조 루소 : 둠스데이 담주에는 바뀔수도있음",
-    "source_url": "https://www.dogdrip.net/dogdrip/740076666?sort_index=popular&page=8",
-    "thumbnail": "assets/740076666/322d9622d7c0e5ba.jpg",
-    "votes": "107",
-    "comments": "45",
-    "published": "1 일 전",
-    "archived_at": "2026-12-18T22:21:46",
-    "archived_comment_count": 45,
-    "comment_archive_version": 4
-  },
-  {
-    "id": "740076302",
-    "title": "트럼프, 엡스타인 파일 공개 법안에 거부권을 행사.",
-    "source_url": "https://www.dogdrip.net/dogdrip/740076302?sort_index=popular&page=8",
-    "thumbnail": "assets/740076302/7fb8610a20081575.jpg",
-    "votes": "151",
-    "comments": "19",
-    "published": "1 일 전",
-    "archived_at": "2026-12-18T22:22:00",
-    "archived_comment_count": 19,
-    "comment_archive_version": 4
-  },
-  {
-    "id": "740072645",
-    "title": "도로 옆에 풍력 발전기를 설치한 인도.",
-    "source_url": "https://www.dogdrip.net/dogdrip/740072645?sort_index=popular&page=8",
-    "thumbnail": "assets/740072645/74aa08c3a1a15dc7.jpg",
-    "votes": "101",
-    "comments": "35",
-    "published": "1 일 전",
-    "archived_at": "2026-12-18T22:22:28",
-    "archived_comment_count": 35,
-    "comment_archive_version": 4
-  },
-  {
-    "id": "740071875",
-    "title": "쓰레드에서 좋아요 5000개 받은 댓글",
-    "source_url": "https://www.dogdrip.net/dogdrip/740071875?sort_index=popular&page=8",
-    "thumbnail": "assets/740071875/70a8e672cc72aac4.jpg",
-    "votes": "129",
-    "comments": "4",
-    "published": "1 일 전",
-    "archived_at": "2026-12-18T22:22:43",
-    "archived_comment_count": 4,
-    "comment_archive_version": 4
-  },
-  {
-    "id": "740067151",
-    "title": "종교를 떠나서 대단한 사람",
-    "source_url": "https://www.dogdrip.net/dogdrip/740067151?sort_index=popular&page=8",
-    "thumbnail": "assets/740067151/81ae4e302e425234.jpg",
-    "votes": "152",
-    "comments": "21",
-    "published": "1 일 전",
-    "archived_at": "2026-12-18T22:23:52",
-    "archived_comment_count": 21,
-    "comment_archive_version": 4
-  },
-  {
-    "id": "740064424",
-    "title": "이슈였던 10대 흑인이 법정에서 한 너무 멍청한 소리 ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
-    "source_url": "https://www.dogdrip.net/dogdrip/740064424?sort_index=popular&page=8",
-    "thumbnail": "assets/740064424/b2eaced6de5a4815.jpg",
-    "votes": "159",
-    "comments": "28",
-    "published": "1 일 전",
-    "archived_at": "2026-12-18T22:24:04",
-    "archived_comment_count": 28,
-    "comment_archive_version": 4
-  },
-  {
-    "id": "740063016",
-    "title": "운전하면서 여친 허벅지 만지지 마라",
-    "source_url": "https://www.dogdrip.net/dogdrip/740063016?sort_index=popular&page=8",
-    "thumbnail": "assets/740063016/b74badd11ddb518d.jpg",
-    "votes": "129",
-    "comments": "27",
-    "published": "1 일 전",
-    "archived_at": "2026-12-18T22:24:39",
-    "archived_comment_count": 27,
-    "comment_archive_version": 4
-  },
-  {
-    "id": "740061673",
-    "title": "사찰음식 역겹다고 말한 외국인한테 광분하는 일본인들",
-    "source_url": "https://www.dogdrip.net/dogdrip/740061673?sort_index=popular&page=8",
-    "thumbnail": "assets/740061673/b55036f098f37049.jpg",
-    "votes": "141",
-    "comments": "35",
-    "published": "1 일 전",
-    "archived_at": "2026-12-18T22:25:52",
-    "archived_comment_count": 35,
-    "comment_archive_version": 4
-  },
-  {
-    "id": "740061366",
-    "title": "존재도 몰랐던 마우스휠 숨겨진 꿀기능",
-    "source_url": "https://www.dogdrip.net/dogdrip/740061366?sort_index=popular&page=8",
-    "thumbnail": "assets/740061366/2d83e70960795cff.jpg",
-    "votes": "151",
-    "comments": "8",
-    "published": "1 일 전",
-    "archived_at": "2026-12-18T22:26:08",
-    "archived_comment_count": 8,
-    "comment_archive_version": 4
-  },
-  {
-    "id": "740061235",
-    "title": "아시아나 항공 본사근황",
-    "source_url": "https://www.dogdrip.net/dogdrip/740061235?sort_index=popular&page=8",
-    "thumbnail": "assets/740061235/49146fac82837701.jpg",
-    "votes": "110",
-    "comments": "2",
-    "published": "1 일 전",
-    "archived_at": "2026-12-18T22:26:25",
-    "archived_comment_count": 2,
-    "comment_archive_version": 4
-  },
-  {
-    "id": "740060746",
-    "title": "둠스데이 평가가 낮아진 주요 원인",
-    "source_url": "https://www.dogdrip.net/dogdrip/740060746?sort_index=popular&page=8",
-    "thumbnail": "assets/740060746/164e5e2940da0cea.jpg",
-    "votes": "128",
-    "comments": "36",
-    "published": "1 일 전",
-    "archived_at": "2026-12-18T22:27:10",
-    "archived_comment_count": 36,
-    "comment_archive_version": 4
-  },
-  {
-    "id": "740060605",
-    "title": "회사에서 복사할때 꼭 이면지 써라 얘들아..",
-    "source_url": "https://www.dogdrip.net/dogdrip/740060605?sort_index=popular&page=8",
-    "thumbnail": "assets/740060605/8311f962cceec31a.jpg",
-    "votes": "134",
-    "comments": "38",
-    "published": "1 일 전",
-    "archived_at": "2026-12-18T22:27:26",
-    "archived_comment_count": 38,
-    "comment_archive_version": 4
-  },
-  {
-    "id": "740058374",
-    "title": "의외로 일본에서는 논란이 되는 행동.jpg",
-    "source_url": "https://www.dogdrip.net/dogdrip/740058374?sort_index=popular&page=8",
-    "thumbnail": "assets/740058374/49a0abfe610452db.jpg",
-    "votes": "95",
-    "comments": "16",
-    "published": "1 일 전",
-    "archived_at": "2026-12-18T22:28:10",
-    "archived_comment_count": 16,
-    "comment_archive_version": 4
-  },
-  {
-    "id": "740057737",
-    "title": "일론머스크가 틀렸다고 지적한 직원",
-    "source_url": "https://www.dogdrip.net/dogdrip/740057737?sort_index=popular&page=8",
-    "thumbnail": "assets/740057737/7d0b67d05405e5b8.jpg",
-    "votes": "169",
-    "comments": "1",
-    "published": "1 일 전",
-    "archived_at": "2026-12-18T22:28:40",
-    "archived_comment_count": 1,
-    "comment_archive_version": 4
-  },
-  {
-    "id": "740057236",
-    "title": "현재 인생 좆된 수능냥이 6명 근황.jpg",
-    "source_url": "https://www.dogdrip.net/dogdrip/740057236?sort_index=popular&page=9",
-    "thumbnail": "assets/740057236/4c444a46fbe26d6d.jpg",
-    "votes": "185",
-    "comments": "11",
-    "published": "1 일 전",
-    "archived_at": "2026-12-18T22:28:52",
-    "archived_comment_count": 11,
-    "comment_archive_version": 4
-  },
-  {
-    "id": "740056969",
-    "title": "일본의 현실이라고 올라온 글",
-    "source_url": "https://www.dogdrip.net/dogdrip/740056969?sort_index=popular&page=9",
-    "thumbnail": "assets/740056969/22d7eee78061c97d.jpg",
-    "votes": "88",
-    "comments": "38",
-    "published": "1 일 전",
-    "archived_at": "2026-12-18T22:29:08",
-    "archived_comment_count": 38,
-    "comment_archive_version": 4
-  },
-  {
-    "id": "740056503",
-    "title": "아들 생일에 아빠가 찜질방으로 간 이유",
-    "source_url": "https://www.dogdrip.net/dogdrip/740056503?sort_index=popular&page=9",
-    "thumbnail": "assets/740056503/fbd7a9907932c5f1.jpg",
-    "votes": "115",
-    "comments": "11",
-    "published": "1 일 전",
-    "archived_at": "2026-12-18T22:29:24",
-    "archived_comment_count": 11,
-    "comment_archive_version": 4
-  },
-  {
-    "id": "740056193",
-    "title": "6.3 아스트라로 앱스타인 문서 복원 중 ㄷㄷ",
-    "source_url": "https://www.dogdrip.net/dogdrip/740056193?sort_index=popular&page=9",
-    "thumbnail": "assets/740056193/71989250e9d1c792.jpg",
-    "votes": "218",
-    "comments": "17",
-    "published": "1 일 전",
-    "archived_at": "2026-12-18T22:29:35",
-    "archived_comment_count": 17,
-    "comment_archive_version": 4
-  },
-  {
-    "id": "740051207",
-    "title": "파친코 작가 '한류는 정부가 만든 것'",
-    "source_url": "https://www.dogdrip.net/dogdrip/740051207?sort_index=popular&page=9",
-    "thumbnail": "assets/740051207/c4fada300774c9cb.jpg",
-    "votes": "174",
-    "comments": "42",
-    "published": "1 일 전",
-    "archived_at": "2026-12-18T22:29:59",
-    "archived_comment_count": 42,
-    "comment_archive_version": 4
-  },
-  {
-    "id": "740047976",
-    "title": "아저씨 진짜23살 맞아요?",
-    "source_url": "https://www.dogdrip.net/dogdrip/740047976?sort_index=popular&page=9",
-    "thumbnail": "assets/740047976/a0e27304d2217094.jpg",
-    "votes": "370",
-    "comments": "34",
-    "published": "1 일 전",
-    "archived_at": "2026-12-18T22:30:19",
-    "archived_comment_count": 34,
-    "comment_archive_version": 4
-  },
-  {
-    "id": "740046557",
-    "title": "새벽 배송 본격 규제 시작",
-    "source_url": "https://www.dogdrip.net/dogdrip/740046557?sort_index=popular&page=9",
-    "thumbnail": "assets/740046557/4bddd3f54593829d.jpg",
-    "votes": "243",
-    "comments": "43",
-    "published": "1 일 전",
-    "archived_at": "2026-12-18T22:30:56",
-    "archived_comment_count": 43,
-    "comment_archive_version": 4
-  },
-  {
-    "id": "740046118",
-    "title": "[단독] 이혜영, 이상민 '40억 대위변제' 내역 요구에 선 그었다..\"추가 입장 無\"",
-    "source_url": "https://www.dogdrip.net/dogdrip/740046118?sort_index=popular&page=9",
-    "thumbnail": "assets/740046118/dfd5325057a78262.jpg",
-    "votes": "121",
-    "comments": "11",
-    "published": "1 일 전",
-    "archived_at": "2026-12-18T22:31:09",
-    "archived_comment_count": 11,
-    "comment_archive_version": 4
-  },
-  {
-    "id": "740044840",
-    "title": "둠스데이가 연 영화계의 신기원",
-    "source_url": "https://www.dogdrip.net/dogdrip/740044840?sort_index=popular&page=9",
-    "thumbnail": "assets/740044840/d269e93dcbee55d4.jpg",
-    "votes": "161",
-    "comments": "12",
-    "published": "1 일 전",
-    "archived_at": "2026-12-18T22:31:22",
-    "archived_comment_count": 12,
-    "comment_archive_version": 4
-  },
-  {
-    "id": "740043900",
-    "title": "반도체 기술 유출 알린 한국인 중국서 징역 8년 ㅎㄷㄷ;;",
-    "source_url": "https://www.dogdrip.net/dogdrip/740043900?sort_index=popular&page=9",
-    "thumbnail": "assets/740043900/6707ed34f44f222a.jpg",
-    "votes": "141",
-    "comments": "23",
-    "published": "1 일 전",
-    "archived_at": "2026-12-18T22:31:54",
-    "archived_comment_count": 23,
-    "comment_archive_version": 4
-  },
-  {
-    "id": "740041834",
-    "title": "[🧌] 한국에 관광 왔다가 3년째 한국에 있는 미국인-조니소말리 근황",
-    "source_url": "https://www.dogdrip.net/dogdrip/740041834?sort_index=popular&page=9",
-    "thumbnail": "",
-    "votes": "202",
-    "comments": "27",
-    "published": "1 일 전",
-    "archived_at": "2026-12-18T22:32:34",
-    "archived_comment_count": 27,
-    "comment_archive_version": 4
-  },
-  {
-    "id": "740042680",
-    "title": "20대 흑인 폭행에 80대 한인 끝내 숨져… “얼굴 피범벅되도록” 맞아 병원 이송된 지 보름만",
-    "source_url": "https://www.dogdrip.net/dogdrip/740042680?sort_index=popular&page=9",
-    "thumbnail": "assets/740042680/3435fee97b8eef41.jpg",
-    "votes": "148",
-    "comments": "11",
-    "published": "1 일 전",
-    "archived_at": "2026-12-18T22:33:07",
-    "archived_comment_count": 11,
-    "comment_archive_version": 4
-  },
-  {
-    "id": "740038757",
-    "title": "햄스터 3시간 가둔 놈이 미친놈인 이유",
-    "source_url": "https://www.dogdrip.net/dogdrip/740038757?sort_index=popular&page=9",
-    "thumbnail": "assets/740038757/dff14bd9ab7aae03.jpg",
-    "votes": "146",
-    "comments": "26",
-    "published": "1 일 전",
-    "archived_at": "2026-12-18T22:33:28",
-    "archived_comment_count": 26,
-    "comment_archive_version": 4
-  },
-  {
-    "id": "740040315",
-    "title": "브라질에 차량 생산 공장 차린 BYD 근황.",
-    "source_url": "https://www.dogdrip.net/dogdrip/740040315?sort_index=popular&page=9",
-    "thumbnail": "assets/740040315/194ddaacc86e1c9e.jpg",
-    "votes": "156",
-    "comments": "30",
-    "published": "1 일 전",
-    "archived_at": "2026-12-18T22:33:45",
-    "archived_comment_count": 30,
-    "comment_archive_version": 4
-  },
-  {
-    "id": "740038751",
-    "title": "이보와 두백의 나라 \"중국\"",
-    "source_url": "https://www.dogdrip.net/dogdrip/740038751?sort_index=popular&page=9",
-    "thumbnail": "assets/740038751/9da245b5ac122d24.jpg",
-    "votes": "174",
-    "comments": "40",
-    "published": "1 일 전",
-    "archived_at": "2026-12-18T22:34:09",
-    "archived_comment_count": 40,
-    "comment_archive_version": 4
-  },
-  {
-    "id": "740036974",
-    "title": "둠스데이 닥터둠 서사가 개박살난 이유..jpg",
-    "source_url": "https://www.dogdrip.net/dogdrip/740036974?sort_index=popular&page=9",
-    "thumbnail": "assets/740036974/a4e9d46ef04ff722.jpg",
-    "votes": "118",
-    "comments": "1",
-    "published": "1 일 전",
-    "archived_at": "2026-12-18T22:34:40",
-    "archived_comment_count": 1,
-    "comment_archive_version": 4
-  },
-  {
-    "id": "740036124",
-    "title": "반도체 기술 유출 알린 한국인 중국서 징역 8년",
-    "source_url": "https://www.dogdrip.net/dogdrip/740036124?sort_index=popular&page=9",
-    "thumbnail": "assets/740036124/6707ed34f44f222a.jpg",
-    "votes": "89",
-    "comments": "1",
-    "published": "1 일 전",
-    "archived_at": "2026-12-18T22:34:47",
-    "archived_comment_count": 1,
-    "comment_archive_version": 4
-  },
-  {
-    "id": "740034907",
-    "title": "\"아기예수 가족 미국왔다면 이민단속됐을 것\"…탈라리코 발언 논란",
-    "source_url": "https://www.dogdrip.net/dogdrip/740034907?sort_index=popular&page=9",
-    "thumbnail": "assets/740034907/8e6a8c31065afbfd.jpg",
-    "votes": "143",
-    "comments": "8",
-    "published": "1 일 전",
-    "archived_at": "2026-12-18T22:36:29",
-    "archived_comment_count": 8,
-    "comment_archive_version": 4
-  },
-  {
-    "id": "740032790",
-    "title": "소아성애자 헌터라고 자칭하던 자경단원 공원에서 딸과 운동하던 아빠를 살해",
-    "source_url": "https://www.dogdrip.net/dogdrip/740032790?sort_index=popular&page=9",
-    "thumbnail": "assets/740032790/bd318ca8bae61268.jpg",
-    "votes": "153",
-    "comments": "39",
-    "published": "1 일 전",
-    "archived_at": "2026-12-18T22:36:45",
-    "archived_comment_count": 39,
-    "comment_archive_version": 4
-  },
-  {
-    "id": "740031252",
-    "title": "헬스 업계가 망해버린 이유.jpg",
-    "source_url": "https://www.dogdrip.net/dogdrip/740031252?sort_index=popular&page=9",
-    "thumbnail": "assets/740031252/181f482f57843e9e.jpg",
-    "votes": "188",
-    "comments": "2",
-    "published": "1 일 전",
-    "archived_at": "2026-12-18T22:37:14",
-    "archived_comment_count": 2,
-    "comment_archive_version": 4
-  },
-  {
     "id": "740204791",
     "title": "혐주의) 와들와들 ㅎㄷㄷ;; 난리난 중국산 돼지고기 근황.jpg",
     "source_url": "https://www.dogdrip.net/740204791",
@@ -1211,6 +552,18 @@
     "archived_comment_count": 7,
     "comment_archive_version": 3,
     "comment_thread_version": 1
+  },
+  {
+    "id": "740203131",
+    "title": "농담을 보면 지능이 보인다",
+    "source_url": "https://www.dogdrip.net/dogdrip/740203131?sort_index=popular&page=3",
+    "thumbnail": "assets/740203131/931ec236b4229e22.jpg",
+    "votes": "175",
+    "comments": "6",
+    "published": "11 시간 전",
+    "archived_at": "2026-12-18T22:03:56",
+    "archived_comment_count": 6,
+    "comment_archive_version": 4
   },
   {
     "id": "740202771",
@@ -2669,6 +2022,18 @@
     "comment_thread_version": 1
   },
   {
+    "id": "740134584",
+    "title": "너네는 절대 어플로 여자 만나지마라",
+    "source_url": "https://www.dogdrip.net/dogdrip/740134584?sort_index=popular&page=5",
+    "thumbnail": "assets/740134584/2d1a9389fc05472b.jpg",
+    "votes": "88",
+    "comments": "5",
+    "published": "10 시간 전",
+    "archived_at": "2026-12-18T22:04:09",
+    "archived_comment_count": 5,
+    "comment_archive_version": 4
+  },
+  {
     "id": "740131984",
     "title": "어느 나라에나 있는 서버실 썰.jpg",
     "source_url": "https://www.dogdrip.net/740131984",
@@ -3358,6 +2723,18 @@
     "comment_thread_version": 1
   },
   {
+    "id": "740103563",
+    "title": "공공기관이 지방으로 가면 절반이 그만둔다는 20대",
+    "source_url": "https://www.dogdrip.net/dogdrip/740103563?sort_index=popular&page=7",
+    "thumbnail": "assets/740103563/8f97987eaf44ae46.jpg",
+    "votes": "150",
+    "comments": "23",
+    "published": "1 일 전",
+    "archived_at": "2026-12-18T22:04:32",
+    "archived_comment_count": 23,
+    "comment_archive_version": 4
+  },
+  {
     "id": "740103021",
     "title": "요즘 베트남 분위기 근황",
     "source_url": "https://www.dogdrip.net/dogdrip/740103021?sort_index=popular&page=1",
@@ -3397,6 +2774,66 @@
     "comment_thread_version": 1
   },
   {
+    "id": "740099518",
+    "title": "둠스데이 진짜 솔직한 감상.jpg",
+    "source_url": "https://www.dogdrip.net/dogdrip/740099518?sort_index=popular&page=7",
+    "thumbnail": "assets/740099518/4fbba071c101e50a.jpg",
+    "votes": "164",
+    "comments": "22",
+    "published": "1 일 전",
+    "archived_at": "2026-12-18T22:04:43",
+    "archived_comment_count": 22,
+    "comment_archive_version": 4
+  },
+  {
+    "id": "740098610",
+    "title": "위암 걸린 작가를 정색하게 만든 댓글",
+    "source_url": "https://www.dogdrip.net/dogdrip/740098610?sort_index=popular&page=7",
+    "thumbnail": "assets/740098610/c2e9786ebe09484b.jpg",
+    "votes": "163",
+    "comments": "50",
+    "published": "1 일 전",
+    "archived_at": "2026-12-18T22:05:09",
+    "archived_comment_count": 50,
+    "comment_archive_version": 4
+  },
+  {
+    "id": "740097422",
+    "title": "40대 싱글은 진짜 없어 보인다",
+    "source_url": "https://www.dogdrip.net/dogdrip/740097422?sort_index=popular&page=7",
+    "thumbnail": "assets/740097422/91b8e0432ec3dd1e.jpg",
+    "votes": "204",
+    "comments": "21",
+    "published": "1 일 전",
+    "archived_at": "2026-12-18T22:05:21",
+    "archived_comment_count": 21,
+    "comment_archive_version": 4
+  },
+  {
+    "id": "740097132",
+    "title": "친형과 이상하게 똑같네요",
+    "source_url": "https://www.dogdrip.net/dogdrip/740097132?sort_index=popular&page=7",
+    "thumbnail": "assets/740097132/290a44cffecb5836.jpg",
+    "votes": "150",
+    "comments": "46",
+    "published": "1 일 전",
+    "archived_at": "2026-12-18T22:10:56",
+    "archived_comment_count": 46,
+    "comment_archive_version": 4
+  },
+  {
+    "id": "740096993",
+    "title": "자기 아빠 결혼식에 가본 사람 있어? ( 내용 길음 )",
+    "source_url": "https://www.dogdrip.net/dogdrip/740096993?sort_index=popular&page=7",
+    "thumbnail": "assets/740096993/4cafeb3a0d3a35f3.jpg",
+    "votes": "196",
+    "comments": "20",
+    "published": "1 일 전",
+    "archived_at": "2026-12-18T22:10:12",
+    "archived_comment_count": 20,
+    "comment_archive_version": 4
+  },
+  {
     "id": "740096101",
     "title": "정부, 야간 배송 종사자 연속근무 제한 검토한다",
     "source_url": "https://www.dogdrip.net/740096101",
@@ -3408,6 +2845,18 @@
     "archived_comment_count": 22,
     "comment_archive_version": 3,
     "comment_thread_version": 1
+  },
+  {
+    "id": "740093960",
+    "title": "AI 활용 미쳤다는 어제 영재발굴단 나온 남자 아이",
+    "source_url": "https://www.dogdrip.net/dogdrip/740093960?sort_index=popular&page=7",
+    "thumbnail": "assets/740093960/bb05718db5e32685.jpg",
+    "votes": "86",
+    "comments": "30",
+    "published": "1 일 전",
+    "archived_at": "2026-12-18T22:14:48",
+    "archived_comment_count": 30,
+    "comment_archive_version": 4
   },
   {
     "id": "740093805",
@@ -3434,6 +2883,30 @@
     "archived_comment_count": 48,
     "comment_archive_version": 3,
     "comment_thread_version": 1
+  },
+  {
+    "id": "740092614",
+    "title": "대한민국 법률에서 '가족' 이 가지는 힘",
+    "source_url": "https://www.dogdrip.net/dogdrip/740092614?sort_index=popular&page=7",
+    "thumbnail": "assets/740092614/2edd60cfd165f591.jpg",
+    "votes": "196",
+    "comments": "4",
+    "published": "1 일 전",
+    "archived_at": "2026-12-18T22:15:14",
+    "archived_comment_count": 4,
+    "comment_archive_version": 4
+  },
+  {
+    "id": "740090437",
+    "title": "현재 속 터지는 Ai 근황",
+    "source_url": "https://www.dogdrip.net/dogdrip/740090437?sort_index=popular&page=7",
+    "thumbnail": "assets/740090437/66701f7b8b1bc786.jpg",
+    "votes": "180",
+    "comments": "1",
+    "published": "1 일 전",
+    "archived_at": "2026-12-18T22:15:32",
+    "archived_comment_count": 1,
+    "comment_archive_version": 4
   },
   {
     "id": "740089298",
@@ -3475,6 +2948,18 @@
     "comment_thread_version": 1
   },
   {
+    "id": "740087171",
+    "title": "모두가 공감하는 마블 히어로 영화의 현 상황",
+    "source_url": "https://www.dogdrip.net/dogdrip/740087171?sort_index=popular&page=7",
+    "thumbnail": "assets/740087171/4134e3003ff15e2a.jpg",
+    "votes": "175",
+    "comments": "30",
+    "published": "1 일 전",
+    "archived_at": "2026-12-18T22:15:44",
+    "archived_comment_count": 30,
+    "comment_archive_version": 4
+  },
+  {
     "id": "740086907",
     "title": "ㅆㄷ)슬라임을 주웠다",
     "source_url": "https://www.dogdrip.net/740086907",
@@ -3486,6 +2971,30 @@
     "archived_comment_count": 10,
     "comment_archive_version": 3,
     "comment_thread_version": 1
+  },
+  {
+    "id": "740086399",
+    "title": "강남 '천룡인' 아파트로 직접 배달해본 기자.jpg",
+    "source_url": "https://www.dogdrip.net/dogdrip/740086399?sort_index=popular&page=7",
+    "thumbnail": "assets/740086399/27fc9e75507c093f.jpg",
+    "votes": "208",
+    "comments": "35",
+    "published": "1 일 전",
+    "archived_at": "2026-12-18T22:18:16",
+    "archived_comment_count": 35,
+    "comment_archive_version": 4
+  },
+  {
+    "id": "740085970",
+    "title": "대한항공 직원들 \"망한 아시아나 출신, 인정해라…찐댄인 척 역겹다\" 조롱.news",
+    "source_url": "https://www.dogdrip.net/dogdrip/740085970?sort_index=popular&page=7",
+    "thumbnail": "assets/740085970/27d85c7f0bd99f39.jpg",
+    "votes": "123",
+    "comments": "19",
+    "published": "1 일 전",
+    "archived_at": "2026-12-18T22:18:28",
+    "archived_comment_count": 19,
+    "comment_archive_version": 4
   },
   {
     "id": "740085677",
@@ -3501,6 +3010,18 @@
     "comment_thread_version": 1
   },
   {
+    "id": "740085230",
+    "title": "영국 측에서 한국군에게 경고날린 이유 레전드",
+    "source_url": "https://www.dogdrip.net/dogdrip/740085230?sort_index=popular&page=7",
+    "thumbnail": "assets/740085230/2f69a5ab71f12352.jpg",
+    "votes": "138",
+    "comments": "48",
+    "published": "1 일 전",
+    "archived_at": "2026-12-18T22:19:00",
+    "archived_comment_count": 48,
+    "comment_archive_version": 4
+  },
+  {
     "id": "740083354",
     "title": "퀄 미쳤다는 최근 AI 영상 근황",
     "source_url": "https://www.dogdrip.net/740083354",
@@ -3514,6 +3035,18 @@
     "comment_thread_version": 1
   },
   {
+    "id": "740081577",
+    "title": "[속보] 둠스데이 반응에 마블 케빈 파이기 긴급 회의 돌입",
+    "source_url": "https://www.dogdrip.net/dogdrip/740081577?sort_index=popular&page=7",
+    "thumbnail": "assets/740081577/aaaa5495629c90c4.jpg",
+    "votes": "145",
+    "comments": "35",
+    "published": "1 일 전",
+    "archived_at": "2026-12-18T22:19:11",
+    "archived_comment_count": 35,
+    "comment_archive_version": 4
+  },
+  {
     "id": "740081034",
     "title": "성별 숨기고 성행위한 트랜스 여성 남성교소도 수감",
     "source_url": "https://www.dogdrip.net/740081034",
@@ -3525,6 +3058,18 @@
     "archived_comment_count": 41,
     "comment_archive_version": 3,
     "comment_thread_version": 1
+  },
+  {
+    "id": "740080243",
+    "title": "1억 왜 못 만듦? 6개월만에 만드는데",
+    "source_url": "https://www.dogdrip.net/dogdrip/740080243?sort_index=popular&page=8",
+    "thumbnail": "assets/740080243/832d0df67d964b4a.jpg",
+    "votes": "207",
+    "comments": "1",
+    "published": "1 일 전",
+    "archived_at": "2026-12-18T22:19:24",
+    "archived_comment_count": 1,
+    "comment_archive_version": 4
   },
   {
     "id": "740079921",
@@ -3553,6 +3098,30 @@
     "comment_thread_version": 1
   },
   {
+    "id": "740078784",
+    "title": "'청담 르엘'을 찐부자들이 더 비웃는 이유",
+    "source_url": "https://www.dogdrip.net/dogdrip/740078784?sort_index=popular&page=8",
+    "thumbnail": "assets/740078784/d7f76ffca6fc2316.jpg",
+    "votes": "186",
+    "comments": "42",
+    "published": "1 일 전",
+    "archived_at": "2026-12-18T22:20:08",
+    "archived_comment_count": 42,
+    "comment_archive_version": 4
+  },
+  {
+    "id": "740078661",
+    "title": "푸바오 통곡이 알바인 이유.jpg",
+    "source_url": "https://www.dogdrip.net/dogdrip/740078661?sort_index=popular&page=8",
+    "thumbnail": "assets/740078661/f06770b42e3df17a.jpg",
+    "votes": "243",
+    "comments": "33",
+    "published": "1 일 전",
+    "archived_at": "2026-12-18T22:19:39",
+    "archived_comment_count": 33,
+    "comment_archive_version": 4
+  },
+  {
     "id": "740078323",
     "title": "알바 면접 런쳤다",
     "source_url": "https://www.dogdrip.net/740078323",
@@ -3566,6 +3135,30 @@
     "comment_thread_version": 1
   },
   {
+    "id": "740077813",
+    "title": "누나에 환상 가지는 새끼들 개역겨움ㅋㅋㅋㅋㅋ",
+    "source_url": "https://www.dogdrip.net/dogdrip/740077813?sort_index=popular&page=8",
+    "thumbnail": "assets/740077813/88636887654ab25b.jpg",
+    "votes": "95",
+    "comments": "10",
+    "published": "1 일 전",
+    "archived_at": "2026-12-18T22:21:31",
+    "archived_comment_count": 10,
+    "comment_archive_version": 4
+  },
+  {
+    "id": "740077790",
+    "title": "암컷아저씨 근황.jpg",
+    "source_url": "https://www.dogdrip.net/dogdrip/740077790?sort_index=popular&page=8",
+    "thumbnail": "assets/740077790/424b8ecd2c4c258b.jpg",
+    "votes": "116",
+    "comments": "6",
+    "published": "1 일 전",
+    "archived_at": "2026-12-18T22:20:41",
+    "archived_comment_count": 6,
+    "comment_archive_version": 4
+  },
+  {
     "id": "740077589",
     "title": "일본 출장업소녀들의 특이한 출장사례",
     "source_url": "https://www.dogdrip.net/740077589",
@@ -3577,6 +3170,30 @@
     "archived_comment_count": 16,
     "comment_archive_version": 3,
     "comment_thread_version": 1
+  },
+  {
+    "id": "740076666",
+    "title": "조 루소 : 둠스데이 담주에는 바뀔수도있음",
+    "source_url": "https://www.dogdrip.net/dogdrip/740076666?sort_index=popular&page=8",
+    "thumbnail": "assets/740076666/322d9622d7c0e5ba.jpg",
+    "votes": "107",
+    "comments": "45",
+    "published": "1 일 전",
+    "archived_at": "2026-12-18T22:21:46",
+    "archived_comment_count": 45,
+    "comment_archive_version": 4
+  },
+  {
+    "id": "740076302",
+    "title": "트럼프, 엡스타인 파일 공개 법안에 거부권을 행사.",
+    "source_url": "https://www.dogdrip.net/dogdrip/740076302?sort_index=popular&page=8",
+    "thumbnail": "assets/740076302/7fb8610a20081575.jpg",
+    "votes": "151",
+    "comments": "19",
+    "published": "1 일 전",
+    "archived_at": "2026-12-18T22:22:00",
+    "archived_comment_count": 19,
+    "comment_archive_version": 4
   },
   {
     "id": "740074248",
@@ -3616,6 +3233,30 @@
     "archived_comment_count": 17,
     "comment_archive_version": 3,
     "comment_thread_version": 1
+  },
+  {
+    "id": "740072645",
+    "title": "도로 옆에 풍력 발전기를 설치한 인도.",
+    "source_url": "https://www.dogdrip.net/dogdrip/740072645?sort_index=popular&page=8",
+    "thumbnail": "assets/740072645/74aa08c3a1a15dc7.jpg",
+    "votes": "101",
+    "comments": "35",
+    "published": "1 일 전",
+    "archived_at": "2026-12-18T22:22:28",
+    "archived_comment_count": 35,
+    "comment_archive_version": 4
+  },
+  {
+    "id": "740071875",
+    "title": "쓰레드에서 좋아요 5000개 받은 댓글",
+    "source_url": "https://www.dogdrip.net/dogdrip/740071875?sort_index=popular&page=8",
+    "thumbnail": "assets/740071875/70a8e672cc72aac4.jpg",
+    "votes": "129",
+    "comments": "4",
+    "published": "1 일 전",
+    "archived_at": "2026-12-18T22:22:43",
+    "archived_comment_count": 4,
+    "comment_archive_version": 4
   },
   {
     "id": "740070330",
@@ -3670,6 +3311,18 @@
     "comment_thread_version": 1
   },
   {
+    "id": "740067151",
+    "title": "종교를 떠나서 대단한 사람",
+    "source_url": "https://www.dogdrip.net/dogdrip/740067151?sort_index=popular&page=8",
+    "thumbnail": "assets/740067151/81ae4e302e425234.jpg",
+    "votes": "152",
+    "comments": "21",
+    "published": "1 일 전",
+    "archived_at": "2026-12-18T22:23:52",
+    "archived_comment_count": 21,
+    "comment_archive_version": 4
+  },
+  {
     "id": "740064939",
     "title": "골든 대참사 이후 소향 근황",
     "source_url": "https://www.dogdrip.net/740064939",
@@ -3694,6 +3347,18 @@
     "archived_comment_count": 29,
     "comment_archive_version": 3,
     "comment_thread_version": 1
+  },
+  {
+    "id": "740064424",
+    "title": "이슈였던 10대 흑인이 법정에서 한 너무 멍청한 소리 ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+    "source_url": "https://www.dogdrip.net/dogdrip/740064424?sort_index=popular&page=8",
+    "thumbnail": "assets/740064424/b2eaced6de5a4815.jpg",
+    "votes": "159",
+    "comments": "28",
+    "published": "1 일 전",
+    "archived_at": "2026-12-18T22:24:04",
+    "archived_comment_count": 28,
+    "comment_archive_version": 4
   },
   {
     "id": "740064071",
@@ -3722,6 +3387,42 @@
     "comment_thread_version": 1
   },
   {
+    "id": "740063016",
+    "title": "운전하면서 여친 허벅지 만지지 마라",
+    "source_url": "https://www.dogdrip.net/dogdrip/740063016?sort_index=popular&page=8",
+    "thumbnail": "assets/740063016/b74badd11ddb518d.jpg",
+    "votes": "129",
+    "comments": "27",
+    "published": "1 일 전",
+    "archived_at": "2026-12-18T22:24:39",
+    "archived_comment_count": 27,
+    "comment_archive_version": 4
+  },
+  {
+    "id": "740061673",
+    "title": "사찰음식 역겹다고 말한 외국인한테 광분하는 일본인들",
+    "source_url": "https://www.dogdrip.net/dogdrip/740061673?sort_index=popular&page=8",
+    "thumbnail": "assets/740061673/b55036f098f37049.jpg",
+    "votes": "141",
+    "comments": "35",
+    "published": "1 일 전",
+    "archived_at": "2026-12-18T22:25:52",
+    "archived_comment_count": 35,
+    "comment_archive_version": 4
+  },
+  {
+    "id": "740061366",
+    "title": "존재도 몰랐던 마우스휠 숨겨진 꿀기능",
+    "source_url": "https://www.dogdrip.net/dogdrip/740061366?sort_index=popular&page=8",
+    "thumbnail": "assets/740061366/2d83e70960795cff.jpg",
+    "votes": "151",
+    "comments": "8",
+    "published": "1 일 전",
+    "archived_at": "2026-12-18T22:26:08",
+    "archived_comment_count": 8,
+    "comment_archive_version": 4
+  },
+  {
     "id": "740061328",
     "title": "IMF 이후 역대급으로 어렵다는 건설업계 근황",
     "source_url": "https://www.dogdrip.net/740061328",
@@ -3733,6 +3434,42 @@
     "archived_comment_count": 25,
     "comment_archive_version": 3,
     "comment_thread_version": 1
+  },
+  {
+    "id": "740061235",
+    "title": "아시아나 항공 본사근황",
+    "source_url": "https://www.dogdrip.net/dogdrip/740061235?sort_index=popular&page=8",
+    "thumbnail": "assets/740061235/49146fac82837701.jpg",
+    "votes": "110",
+    "comments": "2",
+    "published": "1 일 전",
+    "archived_at": "2026-12-18T22:26:25",
+    "archived_comment_count": 2,
+    "comment_archive_version": 4
+  },
+  {
+    "id": "740060746",
+    "title": "둠스데이 평가가 낮아진 주요 원인",
+    "source_url": "https://www.dogdrip.net/dogdrip/740060746?sort_index=popular&page=8",
+    "thumbnail": "assets/740060746/164e5e2940da0cea.jpg",
+    "votes": "128",
+    "comments": "36",
+    "published": "1 일 전",
+    "archived_at": "2026-12-18T22:27:10",
+    "archived_comment_count": 36,
+    "comment_archive_version": 4
+  },
+  {
+    "id": "740060605",
+    "title": "회사에서 복사할때 꼭 이면지 써라 얘들아..",
+    "source_url": "https://www.dogdrip.net/dogdrip/740060605?sort_index=popular&page=8",
+    "thumbnail": "assets/740060605/8311f962cceec31a.jpg",
+    "votes": "134",
+    "comments": "38",
+    "published": "1 일 전",
+    "archived_at": "2026-12-18T22:27:26",
+    "archived_comment_count": 38,
+    "comment_archive_version": 4
   },
   {
     "id": "740060403",
@@ -3748,6 +3485,18 @@
     "comment_thread_version": 1
   },
   {
+    "id": "740058374",
+    "title": "의외로 일본에서는 논란이 되는 행동.jpg",
+    "source_url": "https://www.dogdrip.net/dogdrip/740058374?sort_index=popular&page=8",
+    "thumbnail": "assets/740058374/49a0abfe610452db.jpg",
+    "votes": "95",
+    "comments": "16",
+    "published": "1 일 전",
+    "archived_at": "2026-12-18T22:28:10",
+    "archived_comment_count": 16,
+    "comment_archive_version": 4
+  },
+  {
     "id": "740058299",
     "title": "스포) 둠스데이를 잔인하게 까는 타임지 ㄷㄷ",
     "source_url": "https://www.dogdrip.net/740058299",
@@ -3759,6 +3508,78 @@
     "archived_comment_count": 31,
     "comment_archive_version": 3,
     "comment_thread_version": 1
+  },
+  {
+    "id": "740057737",
+    "title": "일론머스크가 틀렸다고 지적한 직원",
+    "source_url": "https://www.dogdrip.net/dogdrip/740057737?sort_index=popular&page=8",
+    "thumbnail": "assets/740057737/7d0b67d05405e5b8.jpg",
+    "votes": "169",
+    "comments": "1",
+    "published": "1 일 전",
+    "archived_at": "2026-12-18T22:28:40",
+    "archived_comment_count": 1,
+    "comment_archive_version": 4
+  },
+  {
+    "id": "740057236",
+    "title": "현재 인생 좆된 수능냥이 6명 근황.jpg",
+    "source_url": "https://www.dogdrip.net/dogdrip/740057236?sort_index=popular&page=9",
+    "thumbnail": "assets/740057236/4c444a46fbe26d6d.jpg",
+    "votes": "185",
+    "comments": "11",
+    "published": "1 일 전",
+    "archived_at": "2026-12-18T22:28:52",
+    "archived_comment_count": 11,
+    "comment_archive_version": 4
+  },
+  {
+    "id": "740056969",
+    "title": "일본의 현실이라고 올라온 글",
+    "source_url": "https://www.dogdrip.net/dogdrip/740056969?sort_index=popular&page=9",
+    "thumbnail": "assets/740056969/22d7eee78061c97d.jpg",
+    "votes": "88",
+    "comments": "38",
+    "published": "1 일 전",
+    "archived_at": "2026-12-18T22:29:08",
+    "archived_comment_count": 38,
+    "comment_archive_version": 4
+  },
+  {
+    "id": "740056503",
+    "title": "아들 생일에 아빠가 찜질방으로 간 이유",
+    "source_url": "https://www.dogdrip.net/dogdrip/740056503?sort_index=popular&page=9",
+    "thumbnail": "assets/740056503/fbd7a9907932c5f1.jpg",
+    "votes": "115",
+    "comments": "11",
+    "published": "1 일 전",
+    "archived_at": "2026-12-18T22:29:24",
+    "archived_comment_count": 11,
+    "comment_archive_version": 4
+  },
+  {
+    "id": "740056193",
+    "title": "6.3 아스트라로 앱스타인 문서 복원 중 ㄷㄷ",
+    "source_url": "https://www.dogdrip.net/dogdrip/740056193?sort_index=popular&page=9",
+    "thumbnail": "assets/740056193/71989250e9d1c792.jpg",
+    "votes": "218",
+    "comments": "17",
+    "published": "1 일 전",
+    "archived_at": "2026-12-18T22:29:35",
+    "archived_comment_count": 17,
+    "comment_archive_version": 4
+  },
+  {
+    "id": "740055443",
+    "title": "일본 난치병 어린이가 한국어를 배우는 이유",
+    "source_url": "https://www.dogdrip.net/dogdrip/740055443?sort_index=popular&page=7",
+    "thumbnail": "assets/740055443/6147b9668f405c1b.jpg",
+    "votes": "121",
+    "comments": "5",
+    "published": "1 일 전",
+    "archived_at": "2026-12-18T22:17:58",
+    "archived_comment_count": 5,
+    "comment_archive_version": 4
   },
   {
     "id": "740054680",
@@ -3774,6 +3595,54 @@
     "comment_thread_version": 1
   },
   {
+    "id": "740051207",
+    "title": "파친코 작가 '한류는 정부가 만든 것'",
+    "source_url": "https://www.dogdrip.net/dogdrip/740051207?sort_index=popular&page=9",
+    "thumbnail": "assets/740051207/c4fada300774c9cb.jpg",
+    "votes": "174",
+    "comments": "42",
+    "published": "1 일 전",
+    "archived_at": "2026-12-18T22:29:59",
+    "archived_comment_count": 42,
+    "comment_archive_version": 4
+  },
+  {
+    "id": "740047976",
+    "title": "아저씨 진짜23살 맞아요?",
+    "source_url": "https://www.dogdrip.net/dogdrip/740047976?sort_index=popular&page=9",
+    "thumbnail": "assets/740047976/a0e27304d2217094.jpg",
+    "votes": "370",
+    "comments": "34",
+    "published": "1 일 전",
+    "archived_at": "2026-12-18T22:30:19",
+    "archived_comment_count": 34,
+    "comment_archive_version": 4
+  },
+  {
+    "id": "740046557",
+    "title": "새벽 배송 본격 규제 시작",
+    "source_url": "https://www.dogdrip.net/dogdrip/740046557?sort_index=popular&page=9",
+    "thumbnail": "assets/740046557/4bddd3f54593829d.jpg",
+    "votes": "243",
+    "comments": "43",
+    "published": "1 일 전",
+    "archived_at": "2026-12-18T22:30:56",
+    "archived_comment_count": 43,
+    "comment_archive_version": 4
+  },
+  {
+    "id": "740046118",
+    "title": "[단독] 이혜영, 이상민 '40억 대위변제' 내역 요구에 선 그었다..\"추가 입장 無\"",
+    "source_url": "https://www.dogdrip.net/dogdrip/740046118?sort_index=popular&page=9",
+    "thumbnail": "assets/740046118/dfd5325057a78262.jpg",
+    "votes": "121",
+    "comments": "11",
+    "published": "1 일 전",
+    "archived_at": "2026-12-18T22:31:09",
+    "archived_comment_count": 11,
+    "comment_archive_version": 4
+  },
+  {
     "id": "740045015",
     "title": "인간의 3대 욕구란 말로 싸우는 게 이상한 이유",
     "source_url": "https://www.dogdrip.net/740045015",
@@ -3785,6 +3654,30 @@
     "archived_comment_count": 28,
     "comment_archive_version": 3,
     "comment_thread_version": 1
+  },
+  {
+    "id": "740044840",
+    "title": "둠스데이가 연 영화계의 신기원",
+    "source_url": "https://www.dogdrip.net/dogdrip/740044840?sort_index=popular&page=9",
+    "thumbnail": "assets/740044840/d269e93dcbee55d4.jpg",
+    "votes": "161",
+    "comments": "12",
+    "published": "1 일 전",
+    "archived_at": "2026-12-18T22:31:22",
+    "archived_comment_count": 12,
+    "comment_archive_version": 4
+  },
+  {
+    "id": "740043900",
+    "title": "반도체 기술 유출 알린 한국인 중국서 징역 8년 ㅎㄷㄷ;;",
+    "source_url": "https://www.dogdrip.net/dogdrip/740043900?sort_index=popular&page=9",
+    "thumbnail": "assets/740043900/6707ed34f44f222a.jpg",
+    "votes": "141",
+    "comments": "23",
+    "published": "1 일 전",
+    "archived_at": "2026-12-18T22:31:54",
+    "archived_comment_count": 23,
+    "comment_archive_version": 4
   },
   {
     "id": "740042884",
@@ -3800,6 +3693,18 @@
     "comment_thread_version": 1
   },
   {
+    "id": "740042680",
+    "title": "20대 흑인 폭행에 80대 한인 끝내 숨져… “얼굴 피범벅되도록” 맞아 병원 이송된 지 보름만",
+    "source_url": "https://www.dogdrip.net/dogdrip/740042680?sort_index=popular&page=9",
+    "thumbnail": "assets/740042680/3435fee97b8eef41.jpg",
+    "votes": "148",
+    "comments": "11",
+    "published": "1 일 전",
+    "archived_at": "2026-12-18T22:33:07",
+    "archived_comment_count": 11,
+    "comment_archive_version": 4
+  },
+  {
     "id": "740041944",
     "title": "우마무스메 신작 애니 발표!",
     "source_url": "https://www.dogdrip.net/740041944",
@@ -3811,6 +3716,18 @@
     "archived_comment_count": 35,
     "comment_archive_version": 3,
     "comment_thread_version": 1
+  },
+  {
+    "id": "740041834",
+    "title": "[🧌] 한국에 관광 왔다가 3년째 한국에 있는 미국인-조니소말리 근황",
+    "source_url": "https://www.dogdrip.net/dogdrip/740041834?sort_index=popular&page=9",
+    "thumbnail": "",
+    "votes": "202",
+    "comments": "27",
+    "published": "1 일 전",
+    "archived_at": "2026-12-18T22:32:34",
+    "archived_comment_count": 27,
+    "comment_archive_version": 4
   },
   {
     "id": "740040894",
@@ -3839,6 +3756,18 @@
     "comment_thread_version": 1
   },
   {
+    "id": "740040315",
+    "title": "브라질에 차량 생산 공장 차린 BYD 근황.",
+    "source_url": "https://www.dogdrip.net/dogdrip/740040315?sort_index=popular&page=9",
+    "thumbnail": "assets/740040315/194ddaacc86e1c9e.jpg",
+    "votes": "156",
+    "comments": "30",
+    "published": "1 일 전",
+    "archived_at": "2026-12-18T22:33:45",
+    "archived_comment_count": 30,
+    "comment_archive_version": 4
+  },
+  {
     "id": "740039805",
     "title": "둠스포주의)어벤져스를 이긴 3명의 빌런",
     "source_url": "https://www.dogdrip.net/740039805",
@@ -3850,6 +3779,30 @@
     "archived_comment_count": 44,
     "comment_archive_version": 3,
     "comment_thread_version": 1
+  },
+  {
+    "id": "740038757",
+    "title": "햄스터 3시간 가둔 놈이 미친놈인 이유",
+    "source_url": "https://www.dogdrip.net/dogdrip/740038757?sort_index=popular&page=9",
+    "thumbnail": "assets/740038757/dff14bd9ab7aae03.jpg",
+    "votes": "146",
+    "comments": "26",
+    "published": "1 일 전",
+    "archived_at": "2026-12-18T22:33:28",
+    "archived_comment_count": 26,
+    "comment_archive_version": 4
+  },
+  {
+    "id": "740038751",
+    "title": "이보와 두백의 나라 \"중국\"",
+    "source_url": "https://www.dogdrip.net/dogdrip/740038751?sort_index=popular&page=9",
+    "thumbnail": "assets/740038751/9da245b5ac122d24.jpg",
+    "votes": "174",
+    "comments": "40",
+    "published": "1 일 전",
+    "archived_at": "2026-12-18T22:34:09",
+    "archived_comment_count": 40,
+    "comment_archive_version": 4
   },
   {
     "id": "740038107",
@@ -3878,6 +3831,30 @@
     "comment_thread_version": 1
   },
   {
+    "id": "740036974",
+    "title": "둠스데이 닥터둠 서사가 개박살난 이유..jpg",
+    "source_url": "https://www.dogdrip.net/dogdrip/740036974?sort_index=popular&page=9",
+    "thumbnail": "assets/740036974/a4e9d46ef04ff722.jpg",
+    "votes": "118",
+    "comments": "1",
+    "published": "1 일 전",
+    "archived_at": "2026-12-18T22:34:40",
+    "archived_comment_count": 1,
+    "comment_archive_version": 4
+  },
+  {
+    "id": "740036124",
+    "title": "반도체 기술 유출 알린 한국인 중국서 징역 8년",
+    "source_url": "https://www.dogdrip.net/dogdrip/740036124?sort_index=popular&page=9",
+    "thumbnail": "assets/740036124/6707ed34f44f222a.jpg",
+    "votes": "89",
+    "comments": "1",
+    "published": "1 일 전",
+    "archived_at": "2026-12-18T22:34:47",
+    "archived_comment_count": 1,
+    "comment_archive_version": 4
+  },
+  {
     "id": "740035744",
     "title": "아들엄마들의 일상모음",
     "source_url": "https://www.dogdrip.net/740035744",
@@ -3889,6 +3866,30 @@
     "archived_comment_count": 31,
     "comment_archive_version": 3,
     "comment_thread_version": 1
+  },
+  {
+    "id": "740034907",
+    "title": "\"아기예수 가족 미국왔다면 이민단속됐을 것\"…탈라리코 발언 논란",
+    "source_url": "https://www.dogdrip.net/dogdrip/740034907?sort_index=popular&page=9",
+    "thumbnail": "assets/740034907/8e6a8c31065afbfd.jpg",
+    "votes": "143",
+    "comments": "8",
+    "published": "1 일 전",
+    "archived_at": "2026-12-18T22:36:29",
+    "archived_comment_count": 8,
+    "comment_archive_version": 4
+  },
+  {
+    "id": "740032790",
+    "title": "소아성애자 헌터라고 자칭하던 자경단원 공원에서 딸과 운동하던 아빠를 살해",
+    "source_url": "https://www.dogdrip.net/dogdrip/740032790?sort_index=popular&page=9",
+    "thumbnail": "assets/740032790/bd318ca8bae61268.jpg",
+    "votes": "153",
+    "comments": "39",
+    "published": "1 일 전",
+    "archived_at": "2026-12-18T22:36:45",
+    "archived_comment_count": 39,
+    "comment_archive_version": 4
   },
   {
     "id": "740032698",
@@ -3915,6 +3916,18 @@
     "archived_comment_count": 16,
     "comment_archive_version": 3,
     "comment_thread_version": 1
+  },
+  {
+    "id": "740031252",
+    "title": "헬스 업계가 망해버린 이유.jpg",
+    "source_url": "https://www.dogdrip.net/dogdrip/740031252?sort_index=popular&page=9",
+    "thumbnail": "assets/740031252/181f482f57843e9e.jpg",
+    "votes": "188",
+    "comments": "2",
+    "published": "1 일 전",
+    "archived_at": "2026-12-18T22:37:14",
+    "archived_comment_count": 2,
+    "comment_archive_version": 4
   },
   {
     "id": "740030740",
