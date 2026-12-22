@@ -5,57 +5,58 @@
   <title>개드립 인기글 아카이브</title>
   <style>
     :root { --blue:#4ba3ff; --ink:#e9edf2; --muted:#9aa3ae; --line:#363b43; --panel:#202329; --panel-deep:#17191d; }
-    * { box-sizing:border-box; } body { margin:0; background:#111317; color:var(--ink); font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans KR",sans-serif; }
+    * { box-sizing:border-box; } body { margin:0; background:#111317; color:var(--ink); font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans KR",sans-serif; } .sr-only { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0; }
     .site { max-width:960px; min-height:100vh; margin:auto; background:var(--panel); }
     header { display:flex; align-items:center; gap:12px; height:54px; padding:0 20px; background:var(--panel-deep); border-bottom:1px solid var(--line); }
     h1 { margin:0; font-size:17px; } .updated { margin:0; padding:13px 20px; color:var(--muted); border-bottom:1px solid var(--line); font-size:12px; }
+    .search { display:flex; gap:8px; padding:12px 20px; border-bottom:1px solid var(--line); } .search input { flex:1; min-width:0; border:1px solid var(--line); border-radius:5px; background:#111317; color:var(--ink); padding:9px 10px; font:inherit; } .search input:focus { border-color:var(--blue); outline:2px solid color-mix(in srgb, var(--blue) 35%, transparent); } .search button { border:1px solid var(--blue); border-radius:5px; background:var(--blue); color:#fff; cursor:pointer; padding:9px 12px; font:inherit; } .search button[type="reset"] { background:transparent; border-color:var(--line); color:var(--ink); } .search-status { min-height:20px; margin:0; padding:0 20px 10px; color:var(--muted); font-size:13px; }
     .post-row { display:block; min-height:62px; padding:19px 20px; color:inherit; text-decoration:none; border-bottom:1px solid var(--line); transition:background .15s; }
     .post-row:hover, .post-row:focus-visible { background:#292e36; outline:none; } .post-row.is-read .row-title { color:#777f8a; } .row-title { display:block; overflow:hidden; font-size:18px; line-height:1.35; text-overflow:ellipsis; white-space:nowrap; }
     .pager { display:flex; flex-wrap:wrap; justify-content:center; gap:6px; padding:24px 16px; } .page-link { min-width:34px; padding:8px 10px; border:1px solid var(--line); border-radius:5px; color:var(--ink); text-align:center; text-decoration:none; font-size:14px; } .page-link.page-shift { min-width:52px; } .page-link:hover,.page-link:focus-visible { border-color:var(--blue); color:var(--blue); outline:none; } .page-link.current { background:var(--blue); border-color:var(--blue); color:#fff; pointer-events:none; }
-    @media(max-width:640px) { header { height:50px; padding:0 14px; } .updated { padding:11px 14px; } .post-row { min-height:55px; padding:16px 14px; } .row-title { font-size:16px; } .pager { gap:5px; padding:20px 10px; } .page-link { min-width:32px; padding:7px 8px; } }
+    @media(max-width:640px) { header { height:50px; padding:0 14px; } .updated,.search { padding-left:14px; padding-right:14px; } .search-status { padding-left:14px; padding-right:14px; } .post-row { min-height:55px; padding:16px 14px; } .row-title { font-size:16px; } .pager { gap:5px; padding:20px 10px; } .page-link { min-width:32px; padding:7px 8px; } }
   </style>
 </head>
-<body><main class="site"><header><i class="fa-solid fa-list" aria-hidden="true"></i><h1>개드립 인기글 아카이브</h1></header><p class="updated">보관된 글 8534개 · 9/427 페이지 · 마지막 수집 2026-12-23 02:34</p><a class="post-row" data-post-id="740844408" href="posts/740844408.html">
-  <span class="row-title">일본 스레드에서 돌고있다는 가정필수교육</span>
-</a><a class="post-row" data-post-id="740843987" href="posts/740843987.html">
-  <span class="row-title">&quot; 여자끼리 임신해서 딸만 낳고싶어요 .... &quot; . JPG</span>
-</a><a class="post-row" data-post-id="740843926" href="posts/740843926.html">
-  <span class="row-title">이런곳에서 음식하는 백종원 푸드트럭 ㅎㄷㄷㄷ;;.jpg</span>
-</a><a class="post-row" data-post-id="740843743" href="posts/740843743.html">
-  <span class="row-title">마이클 잭슨 인생 살기 vs 456억원 받기.jpg</span>
-</a><a class="post-row" data-post-id="740843397" href="posts/740843397.html">
-  <span class="row-title">AI 슬롭이 역겨운 이유.jpg</span>
-</a><a class="post-row" data-post-id="740841877" href="posts/740841877.html">
-  <span class="row-title">유독 해외여행갔다오면 개땡기는 음식 1위..jpg</span>
-</a><a class="post-row" data-post-id="740841603" href="posts/740841603.html">
-  <span class="row-title">이 중에 아는거 하나라도 없으면 뛰어내림</span>
-</a><a class="post-row" data-post-id="740840872" href="posts/740840872.html">
-  <span class="row-title">&quot; 운전자만 알 수 있다는 끔찍한 상황 ..... &quot; . GIF</span>
-</a><a class="post-row" data-post-id="740840735" href="posts/740840735.html">
-  <span class="row-title">리트냥이 보험사기 블랙박스영상.mp4</span>
-</a><a class="post-row" data-post-id="740840468" href="posts/740840468.html">
-  <span class="row-title">문화체육부, 스포츠 선수 학폭 신고 들어오면 즉시 대회 출전 금지... &#x27;유죄추정&#x27; 논란.jpg</span>
-</a><a class="post-row" data-post-id="740839888" href="posts/740839888.html">
-  <span class="row-title">교사 &quot;대한민국은 학폭에 지나치게 예민하다&quot;</span>
-</a><a class="post-row" data-post-id="740839611" href="posts/740839611.html">
-  <span class="row-title">개드립 간 북한이 본 한국 지역 특징 보고 떠오른 거</span>
-</a><a class="post-row" data-post-id="740838961" href="posts/740838961.html">
-  <span class="row-title">ADA는 아다가 아니다</span>
-</a><a class="post-row" data-post-id="740838822" href="posts/740838822.html">
-  <span class="row-title">새로 산 로봇 청소기.jpg</span>
-</a><a class="post-row" data-post-id="740838669" href="posts/740838669.html">
-  <span class="row-title">남이 가지고 있는 물건 훔치면 절도인가요?.jpg</span>
-</a><a class="post-row" data-post-id="740837348" href="posts/740837348.html">
-  <span class="row-title">의외로 경상도 사람 아니면 거의 안먹어보는 요리</span>
-</a><a class="post-row" data-post-id="740837017" href="posts/740837017.html">
-  <span class="row-title">부산시 기독교 편향 논란에 민원.jpg</span>
-</a><a class="post-row" data-post-id="740836196" href="posts/740836196.html">
-  <span class="row-title">해리포터) 용기의 그리핀도르에 어울리는 인재</span>
-</a><a class="post-row" data-post-id="740835113" href="posts/740835113.html">
-  <span class="row-title">똑똑한자녀들이 많다는 개그맨 자녀들</span>
-</a><a class="post-row" data-post-id="740835048" href="posts/740835048.html">
-  <span class="row-title">계란에 흰색 실 같은건 뭐야?</span>
-</a><nav class="pager" aria-label="목록 페이지"><a class="page-link" href="index.html">1</a><a class="page-link" href="page-2.html">2</a><a class="page-link" href="page-3.html">3</a><a class="page-link" href="page-4.html">4</a><a class="page-link" href="page-5.html">5</a><a class="page-link" href="page-6.html">6</a><a class="page-link" href="page-7.html">7</a><a class="page-link" href="page-8.html">8</a><a class="page-link current" href="page-9.html" aria-current="page">9</a><a class="page-link" href="page-10.html">10</a><a class="page-link page-shift" href="page-11.html" aria-label="다음 페이지 묶음">다음</a></nav></main><script id="archive-read-list">
+<body><main class="site"><header><i class="fa-solid fa-list" aria-hidden="true"></i><h1>개드립 인기글 아카이브</h1></header><p class="updated">보관된 글 8586개 · 9/430 페이지 · 마지막 수집 2026-12-23 02:33</p><form class="search" id="archive-search" role="search"><label class="sr-only" for="archive-search-input">글 제목 검색</label><input id="archive-search-input" type="search" placeholder="글 제목으로 지난 글 찾기" autocomplete="off"><button type="submit">검색</button><button type="reset">초기화</button></form><p class="search-status" id="archive-search-status" aria-live="polite"></p><section id="archive-post-list"><a class="post-row" data-post-id="740855490" href="posts/740855490.html">
+  <span class="row-title">AI를 주제로 한 2줄 공포 소설.jpg</span>
+</a><a class="post-row" data-post-id="740855241" href="posts/740855241.html">
+  <span class="row-title">괜히 사람 짜증나게하는 말버릇</span>
+</a><a class="post-row" data-post-id="740854358" href="posts/740854358.html">
+  <span class="row-title">어릴때는 ㅅㅅ가 나쁘다던 부모님들</span>
+</a><a class="post-row" data-post-id="740854180" href="posts/740854180.html">
+  <span class="row-title">인스타 공구에 대한 뼈때리는 의문</span>
+</a><a class="post-row" data-post-id="740854066" href="posts/740854066.html">
+  <span class="row-title">자기 딸이 대진연 활동하는게 대견스러운 부모.jpg</span>
+</a><a class="post-row" data-post-id="740853796" href="posts/740853796.html">
+  <span class="row-title">13살 아동 실종 신고 &quot;사망&quot; 으로 입력해 수사대상에서 삭제</span>
+</a><a class="post-row" data-post-id="740853549" href="posts/740853549.html">
+  <span class="row-title">지하철 몰카범만 잡아서 협박한 40대.jpg</span>
+</a><a class="post-row" data-post-id="740853269" href="posts/740853269.html">
+  <span class="row-title">한국인들이 무섭다는 일본인</span>
+</a><a class="post-row" data-post-id="740852469" href="posts/740852469.html">
+  <span class="row-title">AI 영상도 고수가 만들면 다른듯</span>
+</a><a class="post-row" data-post-id="740852337" href="posts/740852337.html">
+  <span class="row-title">행보관한테 미군 보내달라던 신병의 최후.mp4</span>
+</a><a class="post-row" data-post-id="740852232" href="posts/740852232.html">
+  <span class="row-title">백종원 &quot;점주님들께도 기쁜 소식을 전해주고 싶다.&quot;</span>
+</a><a class="post-row" data-post-id="740852189" href="posts/740852189.html">
+  <span class="row-title">유튜브에서 좋아요 2만개를 받은 게시글</span>
+</a><a class="post-row" data-post-id="740852094" href="posts/740852094.html">
+  <span class="row-title">어린 시절 술집 여자랑 잠깐 친구였던 사람.jpg</span>
+</a><a class="post-row" data-post-id="740851952" href="posts/740851952.html">
+  <span class="row-title">꿈꾸던 어른이 되었다는 유튜버</span>
+</a><a class="post-row" data-post-id="740851734" href="posts/740851734.html">
+  <span class="row-title">MCU)3년만에 많은 일이 있었던</span>
+</a><a class="post-row" data-post-id="740851047" href="posts/740851047.html">
+  <span class="row-title">결국 취소된 이지혜 딸 무대</span>
+</a><a class="post-row" data-post-id="740850785" href="posts/740850785.html">
+  <span class="row-title">2026년 전국 비만율 근황.jpg</span>
+</a><a class="post-row" data-post-id="740850246" href="posts/740850246.html">
+  <span class="row-title">지금 이스라엘 수도 텔아비브 근황.</span>
+</a><a class="post-row" data-post-id="740850145" href="posts/740850145.html">
+  <span class="row-title">사회생활에 눈뜬 MZ세대 근황</span>
+</a><a class="post-row" data-post-id="740849869" href="posts/740849869.html">
+  <span class="row-title">내년 1월1일 이후 혼인신고시 100만원, 출산시엔 최대 2000만원 현금지급</span>
+</a></section><section id="archive-search-results" hidden aria-label="검색 결과"></section><nav class="pager" aria-label="목록 페이지"><a class="page-link" href="index.html">1</a><a class="page-link" href="page-2.html">2</a><a class="page-link" href="page-3.html">3</a><a class="page-link" href="page-4.html">4</a><a class="page-link" href="page-5.html">5</a><a class="page-link" href="page-6.html">6</a><a class="page-link" href="page-7.html">7</a><a class="page-link" href="page-8.html">8</a><a class="page-link current" href="page-9.html" aria-current="page">9</a><a class="page-link" href="page-10.html">10</a><a class="page-link page-shift" href="page-11.html" aria-label="다음 페이지 묶음">다음</a></nav></main><script id="archive-read-list">
 (() => {
   const key = "dogdrip-archive-read-posts";
   try {
@@ -68,6 +69,56 @@
       });
     });
   } catch (_) {}
+})();
+</script><script id="archive-search">
+(() => {
+  const form = document.querySelector("#archive-search");
+  const input = document.querySelector("#archive-search-input");
+  const status = document.querySelector("#archive-search-status");
+  const results = document.querySelector("#archive-search-results");
+  const list = document.querySelector("#archive-post-list");
+  const pager = document.querySelector(".pager");
+  let entries;
+
+  const reset = () => {
+    results.hidden = true;
+    results.replaceChildren();
+    list.hidden = false;
+    pager.hidden = false;
+    status.textContent = "";
+  };
+  const showResult = (entry) => {
+    const link = document.createElement("a");
+    link.className = "post-row";
+    link.href = `posts/${entry.id}.html`;
+    link.dataset.postId = entry.id;
+    const title = document.createElement("span");
+    title.className = "row-title";
+    title.textContent = entry.title;
+    link.append(title);
+    return link;
+  };
+  form.addEventListener("submit", async (event) => {
+    event.preventDefault();
+    const query = input.value.trim().toLocaleLowerCase("ko-KR");
+    if (!query) return reset();
+    status.textContent = "검색 중…";
+    try {
+      entries ||= await fetch("archive.json", { cache: "force-cache" }).then((response) => {
+        if (!response.ok) throw new Error("archive index unavailable");
+        return response.json();
+      });
+      const matches = entries.filter((entry) => entry.title.toLocaleLowerCase("ko-KR").includes(query));
+      results.replaceChildren(...matches.map(showResult));
+      results.hidden = false;
+      list.hidden = true;
+      pager.hidden = true;
+      status.textContent = `“${input.value.trim()}” 검색 결과 ${matches.length}개`;
+    } catch (_) {
+      status.textContent = "검색 결과를 불러오지 못했습니다. 잠시 후 다시 시도해 주세요.";
+    }
+  });
+  form.addEventListener("reset", () => setTimeout(reset, 0));
 })();
 </script></body>
 </html>
