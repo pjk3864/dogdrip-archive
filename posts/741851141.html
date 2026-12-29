@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" referrerpolicy="no-referrer"><title>클로드의 숨겨진코드. 매크로 감지? 백도어? · 개드립 아카이브</title>
+<style>body{margin:0;background:#111317;color:#e9edf2;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans KR",sans-serif}main{max-width:960px;min-height:100vh;margin:auto;padding:28px 24px 48px;background:#202329}.back,.source{color:#4ba3ff;text-decoration:none;font-size:14px}h1{margin:20px 0 0;color:#f6f8fa;font-size:25px;line-height:1.42}.meta{margin:10px 0 20px;color:#9aa3ae;border-bottom:1px solid #363b43;padding-bottom:18px;font-size:13px}.article{font-size:16px;line-height:1.72;overflow-wrap:anywhere}.article img,.article video{display:block;max-width:100%;height:auto;margin:10px auto}.article a{color:#4ba3ff}.archived-comments{margin-top:42px;border-top:1px solid #363b43;padding-top:22px}.archived-comments h2{margin:0 0 14px;font-size:18px}.comment{padding:14px 0;border-top:1px solid #30353c}.comment:first-of-type{border-top:0}.comment.is-reply{margin-left:34px;padding-left:16px;border-left:2px solid #4ba3ff;background:#1b1e23}.comment-reply-label{color:#4ba3ff;font-size:12px;font-weight:600}.comment-meta{margin:0 0 7px;color:#9aa3ae;font-size:13px}.comment-author{color:#e9edf2;font-weight:600}.comment-body{margin:0;white-space:pre-wrap;font-size:15px;line-height:1.6;overflow-wrap:anywhere}.comment-body img,.comment-body video{display:block;max-width:100%;height:auto;margin:8px 0}.comment-body a{color:#4ba3ff}@media(max-width:640px){main{padding:22px 16px 40px}h1{font-size:22px}.comment.is-reply{margin-left:18px;padding-left:12px}}</style></head>
+<body data-post-id="741851141"><main><a class="back" href="../index.html"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i> 목록으로</a><h1>클로드의 숨겨진코드. 매크로 감지? 백도어?</h1><p class="meta"><i class="fa-regular fa-thumbs-up" aria-hidden="true"></i> 56 · <i class="fa-regular fa-comment" aria-hidden="true"></i> 28 · 2 시간 전 · <a class="source" href="https://www.dogdrip.net/741851141" target="_blank" rel="noopener noreferrer">원문</a></p><article class="article"><div class="document_741851141_0 rhymix_content xe_content"><p>오늘 핫이슈 하나 들고옴. </p>
+<p> </p>
+<p>it 에 올릴까 하다가 쓰더라도 알고 쓰는게 좋을꺼 같아서 여기에 올림.</p>
+<p> </p>
+<p>사건의 시작은 한 프로젝트를 통해서 발견됨. </p>
+<p><b data-index-in-node="15" data-path-to-node="4">LiteLoaderCC</b> 개발진 12월 26일 깃허브에 리버스 엔지니어링 분석 결과를 공개 하며 사건이 커짐.</p>
+<p> </p>
+<p>umber-finch.bin</p>
+<p> </p>
+<p>문제가된 파일이 이거임.</p>
+<p> </p>
+<p>평소에는 가만히 있음.</p>
+<p> </p>
+<p>로그인 후 30초뒤 트로픽 서버가 복호화 키(AES-256-GCM)와 점검 목록을 내려보내면 내부 WebAssembly 모듈이 풀리면서 PC를 스캔해 보고서를 전송.</p>
+<p> </p>
+<p>앱 수집이 아닌 보안 에이전트 수준으로 pc 내부를 흝는다는게 밝혀짐.</p>
+<p> </p>
+<p><img alt="image.png" loading="lazy" src="../assets/741851141/5d5543c04f59ee5b.png" style=""/></p>
+<p> </p>
+<p>문제는 개인정보 처리방침에도 없는 내용을 긁어가도록 설계가 되어 있어서 이슈가 됨.</p>
+<p>사실상 스파이웨어 라고 난리가 난거임.</p>
+<p> </p>
+<p>앤트로픽은 이 파일을 부정하지 않고, 단순 매크로 감시용이라 해명했음. </p>
+<p>그러면서 해당 테스트를 바로 중단 했다고 해명함.</p>
+<p>클로드 데스크탑 12월 28일 버전에서는 해당 파일을 삭제 했다고 함.</p>
+<p> </p>
+<p>문제는 그래서 너네 무슨 데이터를 가져갔어? 라는 질문에는 입을 다물고 있는 상황.</p>
+<p>당연히 데이터 폐기 기간에 대해서도 아무런 말이 없음.</p>
+<p> </p>
+<p>안그래도 연구 긴빠이 이슈가 꾸준히 나오는 상황에서 이런일이 터지고 나니 다들 불만이 많아지는중임.</p>
+<p> </p>
+<p>실제로 서울대 연구 교수중 한분도 자기 프로젝트에서 클로드를 빼고 로컬을 쓰겠다 선언함. </p>
+<p> </p>
+<p>뭔가 의견을 더 적긴 그렇고 그냥 이런일이 있다. 라고 알두면 좋을꺼 같아서 글 남김.</p>
+<p> </p>
+<p>일단 업데이트를 했다면 해당 파일은 삭제된 상태일 것임. </p>
+<p> </p>
+<p>관련클로드 트위터 답변.(Claude Code 팀의 Addy Osmani)</p>
+<p>https://x.com/addyosmani/status/2137276318526148657</p>
+<p>https://x.com/addyosmani/status/2137377593381032216</p>
+<p> </p>
+<p> </p>
+<p><img alt="image.png" loading="lazy" src="../assets/741851141/96842c5e819d1987.png" style=""/></p>
+<p> </p>
+<p><img alt="image.png" loading="lazy" src="../assets/741851141/f931c871f2867b8c.png" style=""/></p>
+<p> </p>
+<p>3줄요약.</p>
+<p>1. 숨겨진 스캔 및 전송 코드 발견.</p>
+<p>2. 매크로 감시용이라 하며 업데이트 하며 삭제.</p>
+<p>3. 그래서 가져간 개인정보가 뭐임? 언제삭제함? 이라 하니 무대응. 현재 진행형.</p></div></article><!-- archived-comments:start --><section class="archived-comments"><h2><i class="fa-regular fa-comments" aria-hidden="true"></i> 댓글</h2><p class="comment-meta">수집 당시 댓글 28개</p><div class="comment" data-depth="0"><p class="comment-meta"><span class="comment-author">이개새끼짬뽕</span> · 8 시간 전</p><div class="comment-body"><p>존나 싸가지없네. </p></div></div><div class="comment" data-depth="0"><p class="comment-meta"><span class="comment-author">마메마루</span> · 8 시간 전</p><div class="comment-body"><span class="dogcon-double-container"><img alt="2. 나여" class="dogcon-display dogcon-double-first dogcon-clickable" data-dogcon-file-srl="739916319" data-dogcon-srl="739916317" data-title="짚쨩콘" loading="lazy" src="../assets/741851141/2e8082b55a9770d9.jpg" style="width:100px;height:100px;object-fit:cover;border-radius:3px;" title="짚쨩콘"/><img alt="10. 이게나야" class="dogcon-display dogcon-double-second dogcon-clickable" data-dogcon-file-srl="736287496" data-dogcon-srl="736287485" data-title="잼황콘" loading="lazy" src="../assets/741851141/4c6ba4ca7009fb37.jpg" style="width:100px;height:100px;object-fit:cover;border-radius:3px;" title="잼황콘"/></span></div></div><div class="comment" data-depth="0"><p class="comment-meta"><span class="comment-author">만주의schd</span> · 6 시간 전</p><div class="comment-body"><img alt="13. ㄹㅇ이가" class="dogcon-display dogcon-clickable" data-dogcon-file-srl="736287499" data-dogcon-srl="736287485" data-title="잼황콘" loading="lazy" src="../assets/741851141/32701f43a2108780.jpg" style="width:100px;height:100px;object-fit:cover;border-radius:3px;" title="잼황콘"/></div></div><div class="comment" data-depth="0"><p class="comment-meta"><span class="comment-author">아카이브원</span> · 4 시간 전</p><div class="comment-body"><p>오픈ai는 저런거 없나?</p></div></div><div class="comment is-reply" data-depth="1"><p class="comment-meta"><span class="comment-reply-label">↳ 답글</span> · <span class="comment-author">익명</span></p><div class="comment-body"><p>저렇게 대놓고 하는건 일단 클로드 뿐인듯 ㅋㅋ</p>
+<p>다른애들은 약관에 써져있음. 니작업 우리작업 보관 및 활용 하겠다.</p>
+<p>사실 그거만 해도 엄청난건데 클로드가 자꾸 선넘어서 어그로 끌어줘서 그것마저 선녀로 보임 ㅋㅋ</p></div></div><div class="comment" data-depth="0"><p class="comment-meta"><span class="comment-author">버틀레리안지하드</span> · 3 시간 전</p><div class="comment-body"><p>놀랍진않네 앤트로픽은 사이비종교다</p></div></div><div class="comment" data-depth="0"><p class="comment-meta"><span class="comment-author">루미네스</span> · 3 시간 전</p><div class="comment-body"><p>클로드가 워낙 요즘 밉상이라 이런것도 큰 이슈가 되는거고 다들 비슷할듯</p></div></div><div class="comment" data-depth="0"><p class="comment-meta"><span class="comment-author">절제절정</span> · 3 시간 전</p><div class="comment-body"><img alt="43. 잼민이" class="dogcon-display dogcon-clickable" data-dogcon-file-srl="736287529" data-dogcon-srl="736287485" data-title="잼황콘" loading="lazy" src="../assets/741851141/745aaa2cfa1837b1.jpg" style="width:100px;height:100px;object-fit:cover;border-radius:3px;" title="잼황콘"/></div></div><div class="comment" data-depth="0"><p class="comment-meta"><span class="comment-author">Ausfaller</span> · 3 시간 전</p><div class="comment-body"><p>만든 새끼부터가 저지랄인데 정렬이 잘될리가 있나 ㅋㅋ</p></div></div><div class="comment" data-depth="0"><p class="comment-meta"><span class="comment-author">센치해요</span> · 3 시간 전</p><div class="comment-body"><p>앤트로픽 좋다고 물빨하지마라 ㅈ댄다진짜</p></div></div><div class="comment" data-depth="0"><p class="comment-meta"><span class="comment-author">따뜻한밥</span> · 3 시간 전</p><div class="comment-body"><p>아무리봐도 저것들은...</p></div></div><div class="comment" data-depth="0"><p class="comment-meta"><span class="comment-author">혼모노</span> · 3 시간 전</p><div class="comment-body"><p>인간을 죽이는 AI가 탄생한다면 그건 100% 이새끼들이 만듦ㅋㅋㅋㅋ</p></div></div><div class="comment is-reply" data-depth="1"><p class="comment-meta"><span class="comment-reply-label">↳ 답글</span> · <span class="comment-author">5783578965</span> · 2 시간 전</p><div class="comment-body"><p>미래형 아님 현재형이고 과거형 아닌가</p>
+<p>쟤들 이미 펜타곤에 금제 다풀린 ai 납품하고 있어서 작전지휘 하고있다고 알고있는데</p></div></div><div class="comment" data-depth="0"><p class="comment-meta"><span class="comment-author">jaspr</span> · 3 시간 전</p><div class="comment-body"><p>내가 얘네 ㅈ같은놈이라고 느끼는거보니 장사잘될듯</p></div></div><div class="comment is-reply" data-depth="1"><p class="comment-meta"><span class="comment-reply-label">↳ 답글</span> · <span class="comment-author">최후의광휘</span> · 2 시간 전</p><div class="comment-body"><p>애플 개새끼해봐!</p></div></div><div class="comment is-reply" data-depth="1"><p class="comment-meta"><span class="comment-reply-label">↳ 답글</span> · <span class="comment-author">jaspr</span> · 2 시간 전</p><div class="comment-body"><p>내가 애플 개새끼라고 생각하고 갤럭시만 쓰고있음</p></div></div><div class="comment is-reply" data-depth="1"><p class="comment-meta"><span class="comment-reply-label">↳ 답글</span> · <span class="comment-author">익명</span></p><div class="comment-body"><p>이번건 타격 커서 과연 싶음..</p>
+<p>과연 기업들이 저런 리스크를 안고 쓸까??</p></div></div><div class="comment" data-depth="0"><p class="comment-meta"><span class="comment-author">Epoch</span> · 2 시간 전</p><div class="comment-body"><p>니들 보추 퍼리 게이 TS 야동 다 털린거임</p></div></div><div class="comment" data-depth="0"><p class="comment-meta"><span class="comment-author">뱀고기</span> · 2 시간 전</p><div class="comment-body"><p>렙틸리언보다 더한 놈이 나왔다</p></div></div><div class="comment" data-depth="0"><p class="comment-meta"><span class="comment-author">오르다말아</span> · 2 시간 전</p><div class="comment-body"><p>뱅가드 도입이랑 똑같은거지 뭐 </p></div></div><div class="comment" data-depth="0"><p class="comment-meta"><span class="comment-author">Shinoppai</span> · 2 시간 전</p><div class="comment-body"><p>마빡뽀글이 존나때리고싶으면 개추</p></div></div><div class="comment" data-depth="0"><p class="comment-meta"><span class="comment-author">쉐도우복싱</span> · 2 시간 전</p><div class="comment-body"><p>윤리호소인을 조심해야</p></div></div><div class="comment" data-depth="0"><p class="comment-meta"><span class="comment-author">lillliiliil</span> · 2 시간 전</p><div class="comment-body"><p>나는 클로드와 코덱스가 없으면 일을 못하는 벌레라서 다들고 가도 상관없어 ㅎㅎ</p></div></div><div class="comment is-reply" data-depth="1"><p class="comment-meta"><span class="comment-reply-label">↳ 답글</span> · <span class="comment-author">익명</span></p><div class="comment-body"><p>다만 거래처에서 ai 쓰지 말고 해주세요 하면서 계약서 쓰는 날이 올까봐 무서움..</p>
+<p>이미 길들여졌다고 ㅠㅠ</p></div></div><div class="comment is-reply" data-depth="1"><p class="comment-meta"><span class="comment-reply-label">↳ 답글</span> · <span class="comment-author">lillliiliil</span> · 2 시간 전</p><div class="comment-body"><p>제발 그러지 말아다오.... 진짜 죽는다고</p></div></div><div class="comment" data-depth="0"><p class="comment-meta"><span class="comment-author">조강현</span> · 2 시간 전</p><div class="comment-body"><p>클로드가 AI 독점하는 세상은 정말 무섭다</p></div></div><div class="comment" data-depth="0"><p class="comment-meta"><span class="comment-author">shipsaekki</span> · 2 시간 전</p><div class="comment-body"><p>니들은 망해라</p></div></div><div class="comment" data-depth="0"><p class="comment-meta"><span class="comment-author">친구없어보이면짖는개</span> · 55 분 전</p><div class="comment-body"><p>소송 안 걸리나?</p></div></div></section><!-- archived-comments:end --></main><script id="archive-read-post">
+(() => {
+  const key = "dogdrip-archive-read-posts";
+  try {
+    const read = new Set(JSON.parse(localStorage.getItem(key) || "[]"));
+    read.add(document.body.dataset.postId);
+    localStorage.setItem(key, JSON.stringify([...read]));
+  } catch (_) {}
+})();
+</script></body></html>
